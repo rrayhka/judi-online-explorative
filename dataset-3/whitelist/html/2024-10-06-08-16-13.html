@@ -1,0 +1,21 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN"
+   "http://www.w3.org/TR/html4/strict.dtd">
+<html lang="en">
+<head>
+    <meta http-equiv="pragma" content="no-cache">
+    <meta http-equiv="refresh" content="0;url=/site">
+    <title>[bb.com.br]</title>
+    <script>
+        console.log('document.referrer ', document.referrer);
+        try{
+            if(document.referrer.indexOf('bcb') != -1){
+                document.location = "https://www.bb.com.br/ouvidoria"
+            }
+        }catch(e){  
+            console.log('Erro:', e );
+        }
+    </script>
+</head>
+<body>
+</body>
+</html>

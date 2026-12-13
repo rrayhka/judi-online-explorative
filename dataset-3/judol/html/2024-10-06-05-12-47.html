@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mujuurbet</title>
+    <style>
+        body {
+            height: 100%;
+            width: 100%;
+            margin: 0;
+            background-color: #1d0045;
+            background-image: url('img1/Frame2.png');
+            /* æ¿æ¢ä¸ºä½ çèæ¯å¾çè·¯å¾ */
+            background-size: cover;
+            /* èæ¯å¾çææ¯ä¾æ¾å¤§å°è¦çæ´ä¸ªå®¹å¨ */
+            background-position: center;
+            /* ä½¿èæ¯å¾çå¨é¡µé¢ä¸­å¤®å¯¹é½ */
+            background-repeat: no-repeat;
+            /* é²æ­¢å¾çéå¤ */
+        }
+
+        html {
+            height: 100%;
+            margin: 0;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            /* background-color: #2e006c; */
+        }
+
+        /* Main container */
+        .container {
+            position: relative;
+            text-align: center;
+            color: white;
+        }
+
+        /* Top banner */
+        .top-banner {
+            /* background-color: #840080; */
+            padding: 20px;
+        }
+
+        .top-banner img {
+            width: 100px;
+            vertical-align: middle;
+        }
+
+        .top-banner button {
+            /* background-color: #ff0066; */
+            border: none;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            font-size: 18px;
+            cursor: pointer;
+            float: right;
+        }
+
+        /* Main image section */
+        .main-image {
+            margin: 20px 0;
+        }
+
+        .main-image img {
+            width: 80%;
+        }
+
+        /* Social media buttons */
+
+
+        .social-top {
+            position: absolute;
+            top: 100px;
+            right: 0px;
+            background-color: rgba(0, 0, 0, 0.5);
+            /* Semi-transparent background */
+            padding: 5px;
+            border-radius: 10px 0 0 10px;
+            /* Rounded left corners */
+            display: flex;
+            flex-direction: column;
+            /* Stack icons vertically */
+            align-items: center;
+            /* Center the icons horizontally */
+        }
+
+        .header-image {
+            width: 100%;
+            /* å¾çå®½åº¦èªå¨æä¼¸ */
+            height: 92px;
+            /* åºå®é«åº¦ */
+            overflow: hidden;
+            /* è¶åºé¨åéè */
+        }
+
+        /* è®¾ç½®å¾çæ ·å¼ */
+        .header-image img {
+            width: 100%;
+            /* å®½åº¦èªå¨æä¼¸ */
+            height: 100%;
+            /* é«åº¦èªå¨æä¼¸ */
+            object-fit: cover;
+            /* ç¡®ä¿å¾çææ¯ä¾è£åªï¼ä¿æå¡«åææ */
+        }
+
+        .social-top-icon {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            /* background-color: rgba(0, 0, 0, 0.5); */
+            /* Semi-transparent background */
+            padding: 5px;
+            /* border-radius: 10px 0 0 10px; */
+            /* Rounded left corners */
+            display: flex;
+            flex-direction: column;
+            /* Stack icons vertically */
+            align-items: center;
+            /* Center the icons horizontally */
+        }
+
+        .social-top-download {
+            position: absolute;
+            top: 15px;
+            right: 10px;
+            /* background-color: rgba(0, 0, 0, 0.5); */
+            /* Semi-transparent background */
+            padding: 5px;
+            /* border-radius: 10px 0 0 10px; */
+            /* Rounded left corners */
+            display: flex;
+            flex-direction: column;
+            /* Stack icons vertically */
+            align-items: center;
+            /* Center the icons horizontally */
+        }
+
+
+        .social-top img {
+            width: 40px;
+            border-radius: 10px;
+        }
+
+        .game-girl {
+            /* padding: auto;
+             */
+            /* background-color: #7fe67b; */
+            position: absolute;
+            top: 103px;
+
+        }
+
+        .game-girl img {
+            width: 100%;
+            /* å®½åº¦èªå¨æä¼¸ */
+            height: 100%;
+            /* é«åº¦èªå¨æä¼¸ */
+            object-fit: fill;
+        }
+
+        /* Bottom game section */
+        .game-section {
+            /* background-color: #4c008c; */
+            padding: 20px;
+
+            position: absolute;
+
+            top: 580px;
+        }
+
+
+        .game-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+
+        }
+
+        .game-grid img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        /* Game section title */
+        .game-title {
+            height: 108px;
+
+        }
+
+        .game-title img {
+            width: 100%;
+            /* å®½åº¦èªå¨æä¼¸ */
+            height: 100%;
+            /* é«åº¦èªå¨æä¼¸ */
+            object-fit: fill;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <!-- Top banner -->
+
+        <!-- Main image of character -->
+        <div class="header-image">
+            <img height="92px" src="img1/nusa_top_bg.png" alt="">
+        </div>
+        <div class="social-top-icon">
+            <img width="50px" src="img1/nusa_logo.png" alt="">
+            <h>Mujurbet</h>
+            <!-- <img width="65px" src="img1/nusabet.png" alt=""> -->
+        </div>
+        <div class="social-top-download">
+            <a href="javascript:DownloadSoft(1)"> <img width="179px" src="img1/nusa_btn.png"></a>
+        </div>
+        <!-- Social media buttons -->
+
+
+        <div class="game-girl">
+            <img src="img1/nusa_girl1.png">
+        </div>
+
+        <!-- Bottom game section -->
+        <div class="game-section">
+            <div class="game-title"><a href="javascript:DownloadSoft(1)"><img src="img1/banner_10_b.png"></a></div>
+            <div style="height: 15px;"> </div>
+            <div class="game-grid">
+                <a href="javascript:DownloadSoft(1)"><img src="img1/MahjongWaysTwo.png" alt=""></a>
+                <a href="javascript:DownloadSoft(1)"><img src="img1/GatesofOlympus1000.png" alt="Game 2"></a>
+                <a href="javascript:DownloadSoft(1)"><img src="img1/StarlightPrincess1000.png" alt="Game 3"></a>
+                <a href="javascript:DownloadSoft(1)"><img src="img1/WildBountyShowdown.png" alt="Game 4"></a>
+                <a href="javascript:DownloadSoft(1)"><img src="img1/jilifishing1.png" alt="Game 5"></a>
+                <a href="javascript:DownloadSoft(1)"><img src="img1/Treasure_of_Aztec.png" alt="Game 6"></a>
+                <a href="javascript:DownloadSoft(1)"><img src="img1/WildBandito.png" alt="Game 7"></a>
+                <a href="javascript:DownloadSoft(1)"><img src="img1/SweetBonanza1000.png" alt="Game 8"></a>
+            </div>
+        </div>
+
+        <div class="social-top">
+            <a href="https://www.facebook.com/profile.php?id=61565792081524&mibextid=LQQJ4d"><img src="img1/logo_fb.png"
+                    alt="Facebook"></a>
+            <a href="https://www.instagram.com/mujurbetofficial"><img src="img1/logo_ins.png" alt="Instagram"></a>
+            <a href="https://t.me/mujurbet"><img src="img1/logo_tg.png" alt="Telegram"></a>
+            <a href="https://whatsapp.com/channel/0029VapEypm4yltNgdMvqT3S"><img src="img1/logo_ws.png"
+                    alt="WhatsApp"></a>
+            <!-- <a href="https://x.com/nusabet888"><img src="img1/logo_x.png" alt="WhatsApp"></a>
+            <a href="https://www.youtube.com/channel/UCfwb--5QjmDn8TWtwo-KtYQ"><img src="img1/logo_yt.png"
+                    alt="YouTube"></a>
+            <a href="https://chat.ssrchat.com/service/g9aqmo"><img src="img1/kf.png" alt="WhatsApp"></a> -->
+        </div>
+        <!-- <div style="height: 20px;"></div> -->
+    </div>
+
+    <script>
+
+
+        function buildAdjustURL(p0, p1, p2, p3, p4, p5, p6, fbclid, fbpid, fb_access_token, fb_pixel_id, redirect) {
+            if (!p0) {
+                return null;
+            }
+            tracker_token = p0;
+            if (p1 || p2) {
+                campaign = p1 + "(" + p2 + ")";
+            } else {
+                campaign = "";
+            }
+            if (p3 || p4) {
+                adgroup = p3 + "(" + p4 + ")";
+            } else {
+                adgroup = "";
+            }
+            if (p5 || p6) {
+                creative = p5 + "(" + p6 + ")";
+            } else {
+                creative = "";
+            }
+            if (!fbclid) {
+                fbclid = "";
+            }
+            if (!fbpid) {
+                fbPid = "";
+            }
+
+            // build a tracker URL
+            let params = { campaign, adgroup, creative, fbclid, fbpid, redirect };
+            let newURL =
+                "https://app.adjust.com/" +
+                tracker_token +
+                "?" +
+                Object.keys(params)
+                    .map((key) => key + "=" + encodeURIComponent(params[key]))
+                    .join("&");
+            return newURL;
+        }
+
+        function getFbPid() {
+            let fbPid = document.cookie.match(/(^|;) ?_fbp=([^;]*)(;|$)/);
+            if (fbPid) {
+                return fbPid[2];
+            } else {
+                return null;
+            }
+        }
+
+        function getQueryVariable(variable) {
+            var query = window.location.search.substring(1);
+            var vars = query.split("&");
+            for (var i = 0; i < vars.length; i++) {
+                var pair = vars[i].split("=");
+                if (pair[0] == variable) {
+                    return pair[1];
+                }
+            }
+        }
+
+        var refferrerCode = getQueryVariable("referrer_code");
+        if (!refferrerCode) refferrerCode = "";
+        var referUrl = `https://app.adjust.com/1glidl8q?deep_link=xbet27yn102%3A%2F%2F%3Freferrer_code%3D${refferrerCode}&redirect=https%3A%2F%2Fwww.indwin.tech%2Fapk%2Fmujurbet.apk`;
+
+
+        var apkDownloadURL = 'https://www.indwin.tech/apk/mujurbet.apk';
+
+        function DownloadSoft() {
+            console.error()
+            window.location.href = referUrl ?? apkDownloadURL;
+        }
+
+    </script>
+
+</body>
+
+</html>

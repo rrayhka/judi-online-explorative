@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="dns-prefetch" href="https://tpc.googlesyndication.com">
+<link rel="preconnect" href="https://pagead2.googlesyndication.com">
+<link rel="preconnect" href="https://googleads.g.doubleclick.net">
+<link rel="preconnect" href="https://i.musicaimg.com">
+<title>Toda la mÃºsica en MUSICA.COM</title>
+<meta name="description" content="En musica.com puedes escuchar miles de canciones mientras lees sus letras. Playlists, juegos, artÃ­culos de mÃºsica, vÃ­deos virales...">
+<meta name="msapplication-TileColor" content="#56bae5">
+<meta name="theme-color" content="#56bae5">
+<meta name="robots" content="max-image-preview:large">
+<link rel="apple-touch-icon" sizes="180x180" href="https://i.musicaimg.com/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="https://i.musicaimg.com/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="https://i.musicaimg.com/favicon-16x16.png">
+<link rel="manifest" href="/manifest.json">
+<link rel="mask-icon" href="https://i.musicaimg.com/safari-pinned-tab.svg" color="#56bae5">
+<link rel="canonical" href="https://www.musica.com/"><meta property="og:title" content="MUSICA.COM"><meta property="og:type" content="website"><meta property="og:url" content="https://www.musica.com"><meta property="og:image" content="https://i.musicaimg.com/mas-musica/musica.png"><meta property="og:site_name" content="musica.com"><meta property="og:locale" content="es_ES"><meta property="og:locale:alternate" content="es_LA"><meta property="fb:app_id" content="139777552720573"><meta property="og:description" content="En musica.com puedes escuchar miles de canciones mientras lees sus letras. Playlists, juegos, artÃ­culos de mÃºsica, vÃ­deos virales...">
+<script src="https://www.musica.com/js/inmobi.js?v=2" async></script>
+
+<link rel="stylesheet" href="https://www.musica.com/css/estilo-m18a.css">
+
+<style>
+@media(min-width:1000px){html{overflow-y:scroll}}
+body{margin:0 auto;max-width:1000px;padding:0;background-color:#f6f6f6;color:#000101}
+body,a,p,td{font-family:arial;font-size:1em}
+.margen{padding:0.25em 0;line-height:1.3em}
+#header{max-width:1000px;position:fixed;text-align:center;width:100%;border-bottom:0px;background-color:#56BAE5;z-index:7;height:46px}
+#header .head1{float:left;padding:15px 15px 10px 11px;cursor:pointer}
+#header .head2{float:right;padding:11px 11px 10px 5px;cursor:pointer}
+#header #head3{padding-top:8px}#header #head3 img{width:200px;height:28px}
+@media(max-width:340px){#header #head3{padding-top:12px}#header #head3 img{width:150px;height:21px}}
+#header .head4{float:right;padding:11px 6px 10px 15px;cursor:pointer}
+#header .head4 span{font-family:arial;font-size:20px;color:#fff}
+#header #user{padding-top:8px}
+.dott{margin:0.4em 0;padding:1em 0;border-top:1px #cdcdcd dotted}
+#header #user{display:none}
+#header #user div {border:2px #fff solid;padding:2px 6px;border-radius:5px;background-color:#000}
+article,section,aside,hgroup,nav,header,footer,figure,figcaption,main{display:block}
+
+h1{margin:0px 0px 8px 0px;color:#000;text-transform:uppercase;font-size:1.7em;line-height:1.1em}
+#buscar{position:relative}
+.imagenle{background-image:url('https://i.musicaimg.com/i6/letras.png')}.generos span{font-size:12px;color:#666;display:block;padding-top:1px}.generos li{padding:0px 1px 4px 1px}.generos li a{display:block;border-radius:12px;width:62px;padding:3px 1px}.generos li a:hover{background-color:#efefef}
+</style>
+</head>
+<body>
+<header id="header">
+<img onclick="menu()" class="head1" src="https://i.musicaimg.com/i8/menu.svg" onerror="this.onerror=null;this.src='https://i.musicaimg.com/i8/menu.png'" alt="menÃº de musica.com" width="20" height="18">
+<img onclick="buscar()" class="head2" src="https://i.musicaimg.com/i8/lupa.svg" onerror="this.onerror=null;this.src='https://i.musicaimg.com/i8/lupa.png'" alt="buscar en musica.com" width="25" height="25">
+<img id="nouser" onclick="login('')" class="head4" src="https://i.musicaimg.com/i8/login-3.svg" onerror="this.onerror=null;this.src='https://i.musicaimg.com/i8/login-3.png'" alt="Login" width="29" height="25">
+
+<div id="user" class="head4" onclick="usermenu()">
+<aside><div><span id="inicial"></span></div></aside>
+</div>
+<div id="head3"><a href="https://www.musica.com"><img src="https://i.musicaimg.com/im/musica.svg" onerror="this.onerror=null;this.src='https://i.musicaimg.com/im/musica.png'" alt="musica.com"></a></div>
+</header>
+<div id="top"></div>
+
+<div class="buscador-sticky">
+<aside id="buscar" class="msc">
+<form method="get" action="https://www.musica.com/letras.asp">
+<div class="caja">
+<input type="text" id="t2" name="t2" aria-label="t2" value="" placeholder="Buscar letras, artistas, mÃºsica" autocomplete="off">
+</div>
+</form>
+<div id="b_tab">
+<ul><li class="b_sec" id="all" onclick="busqueda('all')"><span>Todo</span></li><li class="b_sec" id="gru" onclick="busqueda('gru')"><span>Artistas</span></li><li class="b_sec" id="let" onclick="busqueda('let')"><span>Canciones</span></li></ul>
+<div id="b_result"></div>
+</div>
+</aside>
+</div>
+
+
+
+<div class="rst" style="width:100%;margin:auto auto 8px auto">
+<div class="menuletras">
+  <img src="https://i.musicaimg.com/i23/disquito.svg" onerror="this.onerror=null;this.src='https://i.musicaimg.com/i23/disquito.png'" alt="disquito" width="64" height="64" style="float:right">
+<h1>MUSICA.COM</h1><p style="padding-bottom:8px">Escucha miles de canciones mientras lees sus letras. Playlists, juegos, artÃ­culos de mÃºsica, vÃ­deos virales...</p>
+<nav>
+
+<ul>
+<li><a title="Letras de Canciones" href="https://www.musica.com/letras.asp?letras=canciones" class="btnaz">Letras</a></li>
+<li><a title="TOP mÃºsica, mejores artistas" href="https://www.musica.com/letras.asp?topmusica=musica" class="btnaz">Top Artistas</a></li>
+<li><a title="Playlists de Canciones" href="https://www.musica.com/letras.asp?playlist=musica" class="btnaz">Playlists</a></li>
+<li><a onclick="buscar()" class="btnaz bordero"><img alt="buscador" src="https://i.musicaimg.com/i9/lupa-azul.svg" onerror="this.onerror=null;this.src='https://i.musicaimg.com/i9/lupa-azul.png'" height="14" width="14"></a></li>
+</ul>
+
+</nav>
+
+
+
+</div>
+</div>
+
+<aside style="text-align:center;overflow:hidden;border-spacing:0px;margin:auto auto 8px auto">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2326895867119694"
+     crossorigin="anonymous"></script>
+<!-- musica_adaptable -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-2326895867119694"
+     data-ad-slot="5732538098"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle||[]).pauseAdRequests=1;
+(adsbygoogle = window.adsbygoogle||[]).push({});
+</script>
+</aside>
+<div class="rst rst3">
+<h2 style="margin-bottom:0px;color:#cf209a">Nueva MÃºsica</h2>
+<div class="menuletras generos">
+<ul style="margin-left:-8px">
+<li><a href="https://www.musica.com/letras.asp?playlist=novedades-pop"><img src="https://i.musicaimg.com/i23b/pop.svg" onerror="this.onerror=null;this.src='https://i.musicaimg.com/i23b/pop.png'" width="45" height="45" alt="MÃºsica Pop" title="Novedades MÃºsica Pop"><span>Pop</span></a></li>
+<li><a href="https://www.musica.com/letras.asp?playlist=novedades-rock"><img src="https://i.musicaimg.com/i23b/rock.svg" onerror="this.onerror=null;this.src='https://i.musicaimg.com/i23b/rock.png'" width="45" height="45" alt="MÃºsica Rock" title="Novedades MÃºsica Rock"><span>Rock</span></a></li>
+<li><a href="https://www.musica.com/letras.asp?playlist=novedades-musica-latina"><img src="https://i.musicaimg.com/i23b/latina.svg" onerror="this.onerror=null;this.src='https://i.musicaimg.com/i23b/latina.png'" width="45" height="45" alt="MÃºsica Latina" title="Novedades MÃºsica Latina"><span>Latina</span></a></li>
+<li><a href="https://www.musica.com/letras.asp?playlist=novedades-hip-hop"><img src="https://i.musicaimg.com/i23b/hip-hop.svg" onerror="this.onerror=null;this.src='https://i.musicaimg.com/i23b/hip-hop.png'" width="45" height="45" alt="MÃºsica Hip-Hop" title="Novedades Hip-Hop"><span>Hip-Hop</span></a></li>
+<li><a href="https://www.musica.com/letras.asp?playlist=novedades-reggaeton"><img src="https://i.musicaimg.com/i23b/reggaeton.svg" onerror="this.onerror=null;this.src='https://i.musicaimg.com/i23b/reggaeton.png'" width="45" height="45" alt="MÃºsica ReggaetÃ³n" title="Novedades ReggaetÃ³n"><span>ReggaetÃ³n</span></a></li>
+<li><a href="https://www.musica.com/letras.asp?playlist=novedades-trap"><img src="https://i.musicaimg.com/i23b/trap.svg" onerror="this.onerror=null;this.src='https://i.musicaimg.com/i23b/trap.png'" width="45" height="45" alt="MÃºsica Trap" title="Novedades Trap"><span>Trap</span></a></li>
+<li><a href="https://www.musica.com/letras.asp?playlist=novedades-musica-indie"><img src="https://i.musicaimg.com/i23b/indie.svg" onerror="this.onerror=null;this.src='https://i.musicaimg.com/i23b/indie.png'" width="45" height="45" alt="MÃºsica Indie" title="Novedades MÃºsica Indie"><span>Indie</span></a></li>
+<li><a href="https://www.musica.com/letras.asp?playlist=novedades-heavy"><img src="https://i.musicaimg.com/i23b/heavy.svg" onerror="this.onerror=null;this.src='https://i.musicaimg.com/i23b/heavy.png'" width="45" height="45" alt="MÃºsica Heavy" title="Novedades Heavy"><span>Heavy</span></a></li>
+<li><a href="https://www.musica.com/letras.asp?playlist=novedades-musica-electronica"><img src="https://i.musicaimg.com/i23b/electronica.svg" onerror="this.onerror=null;this.src='https://i.musicaimg.com/i23b/electronica.png'" width="45" height="45" alt="MÃºsica ElectrÃ³nica" title="Novedades MÃºsica ElectrÃ³nica"><span>ElectrÃ³nica</span></a></li>
+<li><a href="https://www.musica.com/letras.asp?playlist=musica"><img src="https://i.musicaimg.com/i23b/mas.svg" onerror="this.onerror=null;this.src='https://i.musicaimg.com/i23b/mas.png'" width="45" height="45" alt="MÃ¡s MÃºsica" title="MÃ¡s Playlists"><span>MÃ¡s</span></a></li>
+</ul>
+</div>
+<ul class="listado-letras" style="margin:0px 11px"><li class="new"><a href="https://www.musica.com/letras.asp?letra=2615874"><img src="https://i.musicaimg.com/letras/120/2615874.jpg" class="imagen-cancion sombra" width="120" height="120" alt="CanciÃ³n ReciÃ©n Soltera"><div class="info-letra"><p>ReciÃ©n Soltera</p><p class="interprete">Paulo Londra</p><span>Novedad</span></div></a></li><li class="new"><a href="https://www.musica.com/letras.asp?letra=2615886"><img src="https://i.musicaimg.com/letras/120/2615886.jpg" class="imagen-cancion sombra" width="120" height="120" alt="CanciÃ³n Â¿QuÃ© Te PasÃ³? (ft. Jay Wheeler)"><div class="info-letra"><p>Â¿QuÃ© Te PasÃ³? ft. Jay Wheeler</p><p class="interprete">Greeicy</p><span>Novedad</span></div></a></li><li class="new"><a href="https://www.musica.com/letras.asp?letra=2615861"><img src="https://i.musicaimg.com/letras/120/2615861.jpg" class="imagen-cancion sombra" width="120" height="120" alt="CanciÃ³n QuÃ© Pecao (ft. Kapo)"><div class="info-letra"><p>QuÃ© Pecao ft. Kapo</p><p class="interprete">Manuel Turizo</p><span>Novedad</span></div></a></li><li class="new"><a href="https://www.musica.com/letras.asp?letra=2615863"><img src="https://i.musicaimg.com/letras/120/2615863.jpg" class="imagen-cancion sombra" width="120" height="120" alt="CanciÃ³n Hola, quÃ© tal?"><div class="info-letra"><p>Hola, quÃ© tal?</p><p class="interprete">Beret</p><span>Novedad</span></div></a></li><li class="new"><a href="https://www.musica.com/letras.asp?letra=2615887"><img src="https://i.musicaimg.com/letras/120/2615887.jpg" class="imagen-cancion sombra" width="120" height="120" alt="CanciÃ³n JUPiTER"><div class="info-letra"><p>JUPiTER</p><p class="interprete">Coldplay</p><span>Novedad</span></div></a></li><li class="new"><a href="https://www.musica.com/letras.asp?letra=2615877"><img src="https://i.musicaimg.com/letras/120/2615877.jpg" class="imagen-cancion sombra" width="120" height="120" alt="CanciÃ³n Orion (ft. ELENA ROSE)"><div class="info-letra"><p>Orion ft. ELENA ROSE</p><p class="interprete">Boza</p><span>Novedad</span></div></a></li></ul>
+<p class="izq-m"><a href="https://www.musica.com/letras.asp?letras=novedades" class="btnaz">Novedades Musicales</a></p>
+</div>
+
+<div class="rst rst3">
+<h2 style="margin-bottom:0px">TOP Letras de Canciones</h2>
+<div class="menuletras generos">
+<ul style="margin-left:-8px">
+<li><a href="https://www.musica.com/letras.asp?playlist=lo-mejor-del-pop"><img src="https://i.musicaimg.com/i23b/pop.svg" onerror="this.onerror=null;this.src='https://i.musicaimg.com/i23b/pop.png'" width="45" height="45" alt="MÃºsica Pop" title="Lo mejor del Pop"><span>Pop</span></a></li>
+<li><a href="https://www.musica.com/letras.asp?playlist=lo-mejor-del-rock"><img src="https://i.musicaimg.com/i23b/rock.svg" onerror="this.onerror=null;this.src='https://i.musicaimg.com/i23b/rock.png'" width="45" height="45" alt="MÃºsica Rock" title="Lo mejor del Rock"><span>Rock</span></a></li>
+<li><a href="https://www.musica.com/letras.asp?playlist=lo-mejor-de-la-musica-latina"><img src="https://i.musicaimg.com/i23b/latina.svg" onerror="this.onerror=null;this.src='https://i.musicaimg.com/i23b/latina.png'" width="45" height="45" alt="MÃºsica Latina" title="Lo mejor de la MÃºsica Latina"><span>Latina</span></a></li>
+<li><a href="https://www.musica.com/letras.asp?playlist=lo-mejor-del-hip-hop"><img src="https://i.musicaimg.com/i23b/hip-hop.svg" onerror="this.onerror=null;this.src='https://i.musicaimg.com/i23b/hip-hop.png'" width="45" height="45" alt="MÃºsica Hip-Hop" title="Lo mejor del Hip-Hop"><span>Hip-Hop</span></a></li>
+<li><a href="https://www.musica.com/letras.asp?playlist=lo-mejor-del-reggaeton"><img src="https://i.musicaimg.com/i23b/reggaeton.svg" onerror="this.onerror=null;this.src='https://i.musicaimg.com/i23b/reggaeton.png'" width="45" height="45" alt="MÃºsica ReggaetÃ³n" title="Lo mejor del ReggaetÃ³n"><span>ReggaetÃ³n</span></a></li>
+<li><a href="https://www.musica.com/letras.asp?playlist=lo-mejor-del-trap"><img src="https://i.musicaimg.com/i23b/trap.svg" onerror="this.onerror=null;this.src='https://i.musicaimg.com/i23b/trap.png'" width="45" height="45" alt="MÃºsica Trap" title="Lo mejor del Trap"><span>Trap</span></a></li>
+<li><a href="https://www.musica.com/letras.asp?playlist=lo-mejor-de-la-musica-indie"><img src="https://i.musicaimg.com/i23b/indie.svg" onerror="this.onerror=null;this.src='https://i.musicaimg.com/i23b/indie.png'" width="45" height="45" alt="MÃºsica Indie" title="Lo mejor de la MÃºsica Indie"><span>Indie</span></a></li>
+<li><a href="https://www.musica.com/letras.asp?playlist=lo-mejor-del-heavy"><img src="https://i.musicaimg.com/i23b/heavy.svg" onerror="this.onerror=null;this.src='https://i.musicaimg.com/i23b/heavy.png'" width="45" height="45" alt="MÃºsica Heavy" title="Lo mejor del Heavy"><span>Heavy</span></a></li>
+<li><a href="https://www.musica.com/letras.asp?playlist=lo-mejor-de-la-musica-electronica"><img src="https://i.musicaimg.com/i23b/electronica.svg" onerror="this.onerror=null;this.src='https://i.musicaimg.com/i23b/electronica.png'" width="45" height="45" alt="MÃºsica ElectrÃ³nica" title="Lo mejor de la MÃºsica ElectrÃ³nica"><span>ElectrÃ³nica</span></a></li>
+<li><a href="https://www.musica.com/letras.asp?playlist=musica"><img src="https://i.musicaimg.com/i23b/mas.svg" onerror="this.onerror=null;this.src='https://i.musicaimg.com/i23b/mas.png'" width="45" height="45" alt="MÃ¡s MÃºsica" title="MÃ¡s Playlists"><span>MÃ¡s</span></a></li>
+</ul>
+</div>
+<ul class="listado-letras" style="margin:0px 11px"><li><a href="https://www.musica.com/letras.asp?letra=853763"><img src="https://i.musicaimg.com/discos/120/35996.jpg" class="imagen-cancion sombra" width="120" height="120" alt="Portada de SÃ© que te amo"><div class="info-letra"><p>SÃ© que te amo</p><p class="interprete">Los Temerarios</p></div></a></li><li class="li50"><a href="https://www.musica.com/letras.asp?letra=2610677"><img src="https://i.musicaimg.com/videos/63512.jpg" class="imagen-cancion sombra" width="120" height="90" alt="Letra Mil aÃ±os"><div class="info-letra"><p>Mil aÃ±os</p><p class="interprete">MuÃ±equita Milly</p></div></a></li><li><a href="https://www.musica.com/letras.asp?letra=2611125"><img src="https://i.musicaimg.com/letras/120/2611125.jpg" class="imagen-cancion sombra" width="120" height="120" alt="CanciÃ³n Si Antes Te Hubiera Conocido"><div class="info-letra"><p>Si Antes Te Hubiera Conocido</p><p class="interprete">Karol G</p></div></a></li><li><a href="https://www.musica.com/letras.asp?letra=2610248"><img src="https://i.musicaimg.com/letras/100x100/la-musica-de-un-corazon.jpg" class="imagen-cancion sombra" width="120" height="120" alt="La MÃºsica De Un CorazÃ³n"><div class="info-letra"><p>1000 Pedazos</p><p class="interprete">La MÃºsica De Un CorazÃ³n</p></div></a></li><li><a href="https://www.musica.com/letras.asp?letra=2610873"><img src="https://i.musicaimg.com/letras/100x100/enigma-norteno.jpg" class="imagen-cancion sombra" width="120" height="120" alt="Enigma NorteÃ±o"><div class="info-letra"><p>Ãlbum JGL ft. Luis Mexia, Los Dareyes De La Sierra</p><p class="interprete">Enigma NorteÃ±o</p></div></a></li><li class="li50"><a href="https://www.musica.com/letras.asp?letra=2610680"><img src="https://i.musicaimg.com/videos/63515.jpg" class="imagen-cancion sombra" width="120" height="90" alt="Letra CÃ¡ncer de amor"><div class="info-letra"><p>CÃ¡ncer de amor</p><p class="interprete">MuÃ±equita Milly</p></div></a></li><li><a href="https://www.musica.com/letras.asp?letra=2613912"><img src="https://i.musicaimg.com/letras/120/2613912.jpg" class="imagen-cancion sombra" width="120" height="120" alt="CanciÃ³n Las Cartas"><div class="info-letra"><p>Las Cartas</p><p class="interprete">Luister La Voz</p></div></a></li><li><a href="https://www.musica.com/letras.asp?letra=1444768"><img src="https://i.musicaimg.com/letras/120/1444768.jpg" class="imagen-cancion sombra" width="120" height="120" alt="CanciÃ³n Ya serÃ¡ tarde"><div class="info-letra"><p>Ya serÃ¡ tarde</p><p class="interprete">18 Kilates</p></div></a></li><li class="li50"><a href="https://www.musica.com/letras.asp?letra=2615593"><img src="https://i.musicaimg.com/videos/65076.jpg" class="imagen-cancion sombra" width="120" height="90" alt="Letra Disculpe Usted"><div class="info-letra"><p>Disculpe Usted</p><p class="interprete">Los Tigres Del Norte</p></div></a></li><li class="li50"><a href="https://www.musica.com/letras.asp?letra=2615843"><img src="https://i.musicaimg.com/videos/65223.jpg" class="imagen-cancion sombra" width="120" height="90" alt="Letra Disculpe Usted"><div class="info-letra"><p>Disculpe Usted</p><p class="interprete">Los Invasores de Nuevo LeÃ³n</p></div></a></li></ul>
+<p class="izq-m"><a href="https://www.musica.com/letras.asp?letras=canciones" class="btnaz">Letras de canciones</a></p>
+<p class="izq-m" style="font-size:0.9em">* Datos obtenidos de las visitas de esta web</p>
+</div>
+
+<div class="rst menumusica">
+<div class="menuletras">
+
+<nav>
+
+<ul>
+<li><a title="Letras de Canciones" href="https://www.musica.com/letras.asp?letras=canciones" class="btnaz">Letras</a></li>
+<li><a title="TOP mÃºsica, mejores artistas" href="https://www.musica.com/letras.asp?topmusica=musica" class="btnaz">Top Artistas</a></li>
+<li><a title="Playlists de Canciones" href="https://www.musica.com/letras.asp?playlist=musica" class="btnaz">Playlists</a></li>
+<li><a onclick="buscar()" class="btnaz bordero"><img alt="buscador" src="https://i.musicaimg.com/i9/lupa-azul.svg" onerror="this.onerror=null;this.src='https://i.musicaimg.com/i9/lupa-azul.png'" height="14" width="14"></a></li>
+</ul>
+
+<ul>
+<li><a href="https://www.musica.com/letras.asp?g=a" class="btnaz">A</a></li>
+<li><a href="https://www.musica.com/letras.asp?g=b" class="btnaz">B</a></li>
+<li><a href="https://www.musica.com/letras.asp?g=c" class="btnaz">C</a></li>
+<li><a href="https://www.musica.com/letras.asp?g=d" class="btnaz">D</a></li>
+<li><a href="https://www.musica.com/letras.asp?g=e" class="btnaz">E</a></li>
+<li><a href="https://www.musica.com/letras.asp?g=f" class="btnaz">F</a></li>
+<li><a href="https://www.musica.com/letras.asp?g=g" class="btnaz">G</a></li>
+<li><a href="https://www.musica.com/letras.asp?g=h" class="btnaz">H</a></li>
+<li><a href="https://www.musica.com/letras.asp?g=i" class="btnaz">I</a></li>
+<li><a href="https://www.musica.com/letras.asp?g=j" class="btnaz">J</a></li>
+<li><a href="https://www.musica.com/letras.asp?g=k" class="btnaz">K</a></li>
+<li><a href="https://www.musica.com/letras.asp?g=l" class="btnaz">L</a></li>
+<li><a href="https://www.musica.com/letras.asp?g=m" class="btnaz">M</a></li>
+<li><a href="https://www.musica.com/letras.asp?g=n" class="btnaz">N</a></li>
+<li><a href="https://www.musica.com/letras.asp?g=o" class="btnaz">O</a></li>
+<li><a href="https://www.musica.com/letras.asp?g=p" class="btnaz">P</a></li>
+<li><a href="https://www.musica.com/letras.asp?g=q" class="btnaz">Q</a></li>
+<li><a href="https://www.musica.com/letras.asp?g=r" class="btnaz">R</a></li>
+<li><a href="https://www.musica.com/letras.asp?g=s" class="btnaz">S</a></li>
+<li><a href="https://www.musica.com/letras.asp?g=t" class="btnaz">T</a></li>
+<li><a href="https://www.musica.com/letras.asp?g=u" class="btnaz">U</a></li>
+<li><a href="https://www.musica.com/letras.asp?g=v" class="btnaz">V</a></li>
+<li><a href="https://www.musica.com/letras.asp?g=w" class="btnaz">W</a></li>
+<li><a href="https://www.musica.com/letras.asp?g=x" class="btnaz">X</a></li>
+<li><a href="https://www.musica.com/letras.asp?g=y" class="btnaz">Y</a></li>
+<li><a href="https://www.musica.com/letras.asp?g=z" class="btnaz">Z</a></li>
+<li><a href="https://www.musica.com/letras.asp?g=1" class="btnaz">#</a></li>
+</ul>
+
+</nav>
+
+
+
+</div>
+</div>
+
+
+
+<aside class="rst rst3">
+<h2>MÃ¡s MÃºsica</h2>
+<div class="dotted mas-musica"><div class="divm"><a href="https://www.musica.com/letras.asp?puntuaciones=musica"><img class="sombra lazy" src="https://i.musicaimg.com/i/transp.gif" data-src="https://i.musicaimg.com/mas-musica/puntuar-artistas.jpg" data-srcset="https://i.musicaimg.com/mas-musica/puntuar-artistas.jpg" height="60" width="60" alt="Puntuar Artistas"><p>Puntuar Artistas</p><span>PuntÃºa a diferentes cantantes y grupos para establecer sus Ã­ndices de popularidad</span></a></div>
+<div><h3>Letra del dÃ­a</h3><blockquote>Si te embriagas de pasiÃ³n<br>Y no enfrÃ­as tu corazÃ³n<br>TartamudearÃ¡n tus sentidos y quizÃ¡s<br>HablarÃ¡ sÃ³lo el calor y no la razÃ³n<br>Es sabio contar hasta diez.<a href="https://www.musica.com/letras.asp?letra=807952">'La rosa de los vientos', Mago De Oz</a></blockquote></div>
+<div><aside style="overflow:hidden;margin-bottom:14px">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2326895867119694"
+     crossorigin="anonymous"></script>
+<!-- musica_adaptable -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-2326895867119694"
+     data-ad-slot="5732538098"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle||[]).pauseAdRequests=1;
+(adsbygoogle = window.adsbygoogle||[]).push({});
+</script>
+</aside></div>
+<div class="divm"><a href="https://www.musica.com/letras.asp?juegos=musica"><img class="sombra lazy" src="https://i.musicaimg.com/i/transp.gif" data-src="https://i.musicaimg.com/mas-musica/mas-juegos-musica.jpg" data-srcset="https://i.musicaimg.com/mas-musica/mas-juegos-musica.jpg" height="60" width="60" alt="Juegos de MÃºsica"><p>Juegos de MÃºsica</p><span>Trivial de mÃºsica y juegos de fotos distorsionadas y borrosas de artistas</span></a></div><div class="divm"><a href="https://www.musica.com/letras.asp?votaciones=musica"><img class="sombra lazy" src="https://i.musicaimg.com/i/transp.gif" data-src="https://i.musicaimg.com/mas-musica/duelos-artistas.jpg" data-srcset="https://i.musicaimg.com/mas-musica/duelos-artistas.jpg" height="60" width="60" alt="Votaciones Artistas"><p>Votaciones Artistas</p><span>Elige al artista que mÃ¡s te guste para determinar quiÃ©n es el mejor de todos</span></a></div><div class="divm"><a href="https://www.musica.com/letras.asp?o=0"><img class="sombra lazy" src="https://i.musicaimg.com/i/transp.gif" data-src="https://i.musicaimg.com/mas-musica/mas-musica-preguntas.jpg" data-srcset="https://i.musicaimg.com/mas-musica/mas-musica-preguntas.jpg" height="60" width="60" alt="Preguntas sobre tus gustos musicales"><p>Preguntas de MÃºsica</p><span>Â¿A quÃ© artista te gustarÃ­a conocer? Â¿En quÃ© dÃ©cada se hizo la mejor mÃºsica?...</span></a></div><div class="divm"><a href="https://www.musica.com/letras.asp?foros=saludos"><img class="sombra lazy" src="https://i.musicaimg.com/i/transp.gif" data-src="https://i.musicaimg.com/mas-musica/mas-musica-saludos.jpg" data-srcset="https://i.musicaimg.com/mas-musica/mas-musica-saludos.jpg" height="60" width="60" alt="Saludos de cantantes y grupos"><p>Saludos de Artistas</p><span>MÃ¡s de 100 artistas recomiendan musica.com: A. Sanz, Bon Jovi, Camila...</span></a></div>
+<div><aside style="overflow:hidden;margin-bottom:14px">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2326895867119694"
+     crossorigin="anonymous"></script>
+<!-- musica_adaptable -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-2326895867119694"
+     data-ad-slot="5732538098"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>
+    (adsbygoogle = window.adsbygoogle||[]).pauseAdRequests=1;
+    (adsbygoogle = window.adsbygoogle||[]).push({});
+</script>
+</aside></div>
+<div class="divm"><a href="https://www.musica.com/letras.asp?topsocios=musica"><img class="sombra lazy" src="https://i.musicaimg.com/i/transp.gif" data-src="https://i.musicaimg.com/mas-musica/top-socios-socias.jpg" data-srcset="https://i.musicaimg.com/mas-musica/top-socios-socias.jpg" height="60" width="60" alt="TOP Socios/as"><p>TOP Socios/as</p><span>ClasificaciÃ³n de los socios y socias que mÃ¡s colaboran en la pÃ¡gina</span></a></div><div class="divm"><a href="https://www.musica.com/letras.asp?articulo=musica"><img class="sombra lazy" src="https://i.musicaimg.com/i/transp.gif" data-src="https://i.musicaimg.com/mas-musica/mas-musica-articulos.jpg" data-srcset="https://i.musicaimg.com/mas-musica/mas-musica-articulos.jpg" height="60" width="60" alt="ArtÃ­culos de MÃºsica"><p>ArtÃ­culos de MÃºsica</p><span>Chistes de mÃºsica, frases, beneficios de la mÃºsica...</span></a></div><div class="divm"><a href="https://www.musica.com/letras.asp?compartir=musica"><img class="sombra lazy" src="https://i.musicaimg.com/i/transp.gif" data-src="https://i.musicaimg.com/mas-musica/mas-musica-videos.jpg" data-srcset="https://i.musicaimg.com/mas-musica/mas-musica-videos.jpg" height="60" width="60" alt="VÃ­deos Virales de MÃºsica"><p>VÃ­deos Virales</p><span>Los vÃ­deos de mÃºsica mÃ¡s compartidos de Internet</span></a></div></div>
+</aside>
+
+
+
+<div class="rst" style="width:100%;margin:auto auto 8px auto"><div class="menuletras">
+<h3>MÃ¡s Ocio</h3>
+<p class="margen"><a href="https://www.teletexto.com"><strong><span>:: </span>TELETEXTO.COM</strong> - ProgramaciÃ³n TV. GuÃ­a de televisiÃ³n: TVE1, TVE2, Antena 3, Cuatro, Tele5, La Sexta...</a></p>
+<p class="margen"><a href="https://www.musica.com"><strong><span>:: </span>MUSICA.COM</strong> - Letras de canciones, vÃ­deos con letra, playlists de canciones, novedades musicales...</a></p>
+<p class="margen"><a href="https://www.cine.com"><strong><span>:: </span>CINE.COM</strong> - Noticias de cine, datos sobre pelÃ­culas y series. Cartelera de cine...</a></p>
+</div></div>
+
+
+<aside class="rst rst3">
+<div class="OUTBRAIN"
+data-ob-contentUrl="DROP_PERMALINK_HERE"
+data-widget-id="AR_4"
+data-ob-installation-key="ITCLI1C7IO432BO32B016425C"
+></div>
+<script type="text/javascript" async="async"
+src="https://widgets.outbrain.com/outbrain.js"></script>
+</aside>
+
+
+
+
+<footer id="footer" class="rst">
+<div>
+
+<p>Â© 2024 MUSICA.COM</p>
+</div>
+<div class="pri">
+<p><a href="https://www.musica.com/letras.asp?ayuda=faq">
+Ayuda</a> | <a href="https://www.musica.com/letras.asp?contacto=ok">
+Contacto</a> | <a href="https://www.musica.com/letras.asp?privacidad=ok">PolÃ­tica de Privacidad y Cookies</a></p>
+<p>Las letras disponibles tienen propÃ³sitos meramente educativos</p>
+</div>
+</footer>
+
+
+
+<nav id="menu_site" class="site-menu">
+<div class="menu_content">
+<div class="close" onclick="closeall('menu_site')"><img class="lazy" src="https://i.musicaimg.com/i/transp.gif" data-src="https://i.musicaimg.com/i11/close.png" data-srcset="https://i.musicaimg.com/i11/close.png" width="18" height="18" alt="Cerrar"></div>
+<ul class="menu-lat">
+<li><a href="https://www.musica.com"><img class="lazy" src="https://i.musicaimg.com/i/transp.gif" data-src="https://i.musicaimg.com/i12/musica-s.svg" data-srcset="https://i.musicaimg.com/i12/musica-s.svg" height="16" width="16" alt="Musica.com"> MUSICA.COM</a></li>
+<li><a href="https://www.musica.com/letras.asp?letras=canciones"><img class="lazy" src="https://i.musicaimg.com/i/transp.gif" data-src="https://i.musicaimg.com/i12/letras-s.svg" data-srcset="https://i.musicaimg.com/i12/letras-s.svg" height="16" width="16" alt="Letras de Canciones"> Letras de Canciones</a></li>
+<li><a href="https://www.musica.com/letras.asp?letras=novedades"><img class="lazy" src="https://i.musicaimg.com/i/transp.gif" data-src="https://i.musicaimg.com/i12/novedades-s.svg" data-srcset="https://i.musicaimg.com/i12/novedades-s.svg" height="16" width="16" alt="Novedades"> Novedades Musicales</a></li>
+<li><a href="https://www.musica.com/letras.asp?topmusica=musica"><img class="lazy" src="https://i.musicaimg.com/i/transp.gif" data-src="https://i.musicaimg.com/i12/artistas-favoritos-s.svg" data-srcset="https://i.musicaimg.com/i12/artistas-favoritos-s.svg" height="16" width="16" alt="TOP MÃºsica"> TOP Artistas</a></li>
+<li><a href="https://www.musica.com/letras.asp?playlist=musica"><img class="lazy" src="https://i.musicaimg.com/i/transp.gif" data-src="https://i.musicaimg.com/i12/playlist-s.svg" data-srcset="https://i.musicaimg.com/i12/playlist-s.svg" height="16" width="16" alt="Playlists"> Playlists</a></li>
+<li><a href="https://www.musica.com/letras.asp?mas=musica"><img class="lazy" src="https://i.musicaimg.com/i/transp.gif" data-src="https://i.musicaimg.com/i12/mas-musica-s.svg" data-srcset="https://i.musicaimg.com/i12/mas-musica-s.svg" height="16" width="16" alt="MÃ¡s MÃºsica"> MÃ¡s MÃºsica</a></li>
+<li><a href="https://www.musica.com/letras.asp?topsocios=musica"><img class="lazy" src="https://i.musicaimg.com/i/transp.gif" data-src="https://i.musicaimg.com/i12/login-s.svg" data-srcset="https://i.musicaimg.com/i12/login-s.svg" height="16" width="16" alt="TOP Socios/as"> TOP Socios/as</a></li>
+</ul>
+<div class="siguenos"><p>SÃ­guenos</p>
+<a href="https://www.facebook.com/musicacom/" rel="noopener noreferrer" target="_blank"><img class="lazy" src="https://i.musicaimg.com/i/transp.gif" data-src="https://i.musicaimg.com/i12/facebook-s.svg" data-srcset="https://i.musicaimg.com/i12/facebook-s.svg" height="16" width="16" alt="facebook"></a>
+<a href="https://twitter.com/musicapuntocom" rel="noopener noreferrer" target="_blank"><img class="lazy" src="https://i.musicaimg.com/i/transp.gif" data-src="https://i.musicaimg.com/i12/twitter-s.svg" data-srcset="https://i.musicaimg.com/i12/twitter-s.svg" height="16" width="16" alt="twitter"></a>
+<a href="https://www.instagram.com/musicapuntocom/" rel="noopener noreferrer" target="_blank"><img class="lazy" src="https://i.musicaimg.com/i/transp.gif" data-src="https://i.musicaimg.com/i12/instagram-s.svg" data-srcset="https://i.musicaimg.com/i12/instagram-s.svg" height="16" width="16" alt="instagram"></a>
+<a href="https://www.youtube.com/musicapuntocom" rel="noopener noreferrer" target="_blank"><img class="lazy" src="https://i.musicaimg.com/i/transp.gif" data-src="https://i.musicaimg.com/i12/youtube-s.svg" data-srcset="https://i.musicaimg.com/i12/youtube-s.svg" height="16" width="16" alt="youtube"></a>
+</div>
+</div>
+</nav>
+<aside id="menu_user" class="user-menu">
+<div class="menu_content" id="menu_content">
+
+</div>
+</aside>
+
+
+<aside style="height:8px"></aside>
+
+
+
+
+<div id="avisoinferior">
+<h3>Compartir esta pÃ¡gina en...</h3>
+<aside><a href="whatsapp://send?text=https%3A%2F%2Fwww.musica.com%2F%26ref%3Dwhl%0AToda%20la%20mÃºsica%20en%20MUSICA.COM" data-action="share/whatsapp/share" rel="noopener noreferrer" style="background-color:#00803f">Whatsapp</a></aside>
+<aside><a href="https://www.facebook.com/sharer.php?u=https://www.musica.com/&amp;ref=fbl" target="_blank" rel="noopener noreferrer" style="background-color:#3762A7">Facebook</a></aside>
+<aside><a href="https://twitter.com/share?url=https%3A%2F%2Fwww.musica.com%2F%26ref%3Dtwl&text=" target="_blank" rel="noopener noreferrer" style="background-color:#007dad">Twitter</a></aside>
+
+</div>
+
+<script src="https://www.musica.com/js/80.js?v=1" async></script>
+<script src="https://www.musica.com/incsmas/js/lazyload.js"></script>
+
+</body></html>

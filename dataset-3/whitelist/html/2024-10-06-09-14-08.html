@@ -1,0 +1,1149 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="referrer" content="always" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta property="og:description" content="专注于为开发者服务，帮助开发者用代码改变世界" />
+    <meta property="og:image" content="https://assets.cnblogs.com/logo_square.png" />
+    <title>博客园 - 开发者的网上家园</title>
+        <meta name="keywords" content="开发者,程序员,博客园,程序猿,程序媛,极客,码农,编程,代码,软件开发,开源,IT网站,技术社区,Developer,Programmer,Coder,Geek,Coding,Code" />
+        <meta name="description" content="博客园是一个面向开发者的知识分享社区。自创建以来，博客园一直致力并专注于为开发者打造一个纯净的技术交流社区，推动并帮助开发者通过互联网分享知识，从而让更多开发者从中受益。博客园的使命是帮助开发者用代码改变世界。" />
+        <link rel="canonical" href="https://www.cnblogs.com" />
+    <link rel="apple-touch-icon" href="//assets.cnblogs.com/logo_square.png" />
+    <link rel="shortcut icon" href="//assets.cnblogs.com/favicon.svg?v=2" type="image/svg+xml" />
+    <link rel="Stylesheet" type="text/css" href="/css/aggsite-new.min.css?v=8mtvCiMbeGzNfZNr7slzCofpamzuGb2XuJUFEPgf10M" />
+    <link rel="Stylesheet" type="text/css" href="/css/aggsite-mobile-new.min.css?v=ZtkzLouqdQiWcIGuCP0F0hEOnf69tjyJLdWb3z-GTnM" media="only screen and (max-width: 767px)" />
+        <link id="RSSLink" title="RSS" type="application/rss+xml" rel="alternate" href="http://feed.cnblogs.com/blog/sitehome/rss" />
+    <script src="//assets.cnblogs.com/scripts/jquery-3.3.1.min.js" type="text/javascript"></script>
+    <script src="https://cdn-www.cnblogs.com/js/aggsite-new.min.js?v=ZuZYeH8JbcTacF7FmD6vWj4g4YMW_SXGHQ6t6-0DWEw"></script>
+</head>
+<body>
+    <div id="wrapper" class="flow">
+        <div id="top_nav" class="navbar border-none">
+            <nav id="nav_main" class="navbar-main">
+                <ul id="nav_left" class="navbar-list navbar-left">
+                    <li class="navbar-branding">
+                        <a href="https://www.cnblogs.com/" title="开发者的网上家园" role="banner">
+                            <img src="/images/logo.svg?v=2SMrXdIvlZwVoB1akyXm38WIKuTHVqvGD0CweV-B6cY" alt="博客园Logo" />
+                        </a>
+                    </li>
+                    <li><a href="https://cnblogs.vip/">会员</a></li>
+                    <li><a href="https://cnblogs.vip/store">周边</a></li>
+                        <li><a href="https://cnblogs.vip/donate">捐助</a></li>
+                    <li><a href="https://news.cnblogs.com/">新闻</a></li>
+                    <li><a href="https://q.cnblogs.com/">博问</a></li>
+                    <li><a href="https://ing.cnblogs.com/">闪存</a></li>
+                    <li><a href="https://edu.cnblogs.com/">班级</a></li>
+                    <li><a href="https://www.cnblogs.com/cmt/p/18341478">赞助商</a></li>
+                    <li class="dropdown">
+                        <div class="dropdown-button">
+                            <img src="/images/aggsite/pulldown-light.svg" />
+                        </div>
+                        <div class="dropdown-menu">
+                            <a id="nav_legacy" href="/legacy">怀旧</a>
+                            <a href="https://home.cnblogs.com/">园子</a>
+                            <a href="https://group.cnblogs.com/">小组</a>
+                            <a href="https://wz.cnblogs.com/">收藏</a>
+                            <a href="https://zzk.cnblogs.com/">找找看</a>
+                        </div>
+                    </li>
+                </ul>
+                <ul id="nav_right" class="navbar-list navbar-right">
+                    <li>
+                        <form id="zzk_search_enhanced" style="display: none" class="navbar-search dropdown" action="https://zzk.cnblogs.com/s" method="get" role="search">
+                            <input name="w" id="zzk_search_input" placeholder="代码改变世界" type="search" tabindex="3" autocomplete="off" />
+                            <button id="zzk_search_button" onclick="window.navbarSearchManager.triggerActiveOption()">
+                                <img id="search_icon" class="focus-hidden" src="//assets.cnblogs.com/icons/search.svg" alt="搜索" />
+                                <img class="hidden focus-visible" src="//assets.cnblogs.com/icons/enter.svg" alt="搜索" />
+                            </button>
+                            <ul id="navbar_search_options" class="dropdown-menu quick-search-menu">
+                                <li tabindex="0" class="active" onclick="zzkSearch(event, document.getElementById('zzk_search_input').value)">
+                                    <div class="keyword-wrapper">
+                                        <img src="//assets.cnblogs.com/icons/search.svg" alt="搜索" />
+                                        <div class="keyword"></div>
+                                    </div>
+                                    <span class="search-area">所有博客</span>
+                                </li>
+                                <li id="navbar_self_search" tabindex="2">
+                                    <div class="keyword-wrapper">
+                                        <img src="//assets.cnblogs.com/icons/search.svg" alt="搜索" />
+                                        <div class="keyword"></div>
+                                    </div>
+                                    <span class="search-area">我的博客</span>
+                                </li>
+                            </ul>
+                        </form>
+                        <form id="zzk_search" class="navbar-search" action="https://zzk.cnblogs.com/s" method="get" role="search">
+                            <input name="w" id="zzk_search_input" placeholder="代码改变世界" type="text" autocomplete="off" tabindex="3"/>
+                            <button type="submit" id="zzk_search_button">
+                                <img src="/images/aggsite/search.svg" alt="搜索" />
+                            </button>
+                        </form>
+                    </li>
+                    <li id="navbar_login_status" class="navbar-list">
+                        <a class="navbar-user-info navbar-blog" href="https://i.cnblogs.com/EditPosts.aspx?opt=1" alt="写随笔" title="写随笔">
+                            <img id="new_post_icon" class="navbar-icon" src="/images/icons/newpost.svg" alt="写随笔" />
+                        </a>
+                        <a id="navblog-myblog-icon" class="navbar-user-info navbar-blog" href="https://passport.cnblogs.com/GetBlogApplyStatus.aspx" alt="我的博客" title="我的博客">
+                            <img id="myblog_icon" class="navbar-icon" src="/images/icons/myblog.svg" alt="我的博客" />
+                        </a>
+                        <a class="navbar-user-info navbar-message navbar-icon-wrapper" href="https://msg.cnblogs.com/" alt="短消息" title="短消息">
+                            <img id="msg_icon" class="navbar-icon" src="/images/icons/message.svg?v=9K5-cNsbJbeitPFRa_xhJlz37hiIsm4mu7-MMPgi9LQ" alt="短消息" />
+                            <span id="msg_count" style="display: none"></span>
+                        </a>
+                        <a id="navbar_lite_mode_indicator" data-current-page="aggsite" style="display: none" href="javascript:void(0)" alt="简洁模式" title="简洁模式启用，您在访问他人博客时会使用简洁款皮肤展示">
+                            <img class="navbar-icon" src="/images/icons/lite-mode-on.svg" alt="简洁模式" />
+                        </a>
+                        <div id="user_info" class="navbar-user-info dropdown">
+                            <a class="dropdown-button" href="https://home.cnblogs.com/">
+                                <img id="user_icon" class="navbar-avatar" src="/images/icons/avatar-default.svg" alt="用户头像" />
+                            </a>
+                            <div class="dropdown-menu" id="navbar_menu">
+                                <a id="navblog-myblog-text" href="https://passport.cnblogs.com/GetBlogApplyStatus.aspx">我的博客</a>
+                                <a href="https://home.cnblogs.com/">我的园子</a>
+                                <a href="https://account.cnblogs.com/settings/account">账号设置</a>
+                                <a href="javascript:void(0)" id="navbar_lite_mode_toggle" title="简洁模式会使用简洁款皮肤显示所有博客">
+    简洁模式 <img id="navbar_lite_mode_on" src="/images/lite-mode-check.svg" class="hide" /><span id="navbar_lite_mode_spinner" class="hide">...</span>
+</a>
+                                <a href="javascript:void(0)" onclick="account.logout();">退出登录</a>
+                            </div>
+                        </div>
+                        <a class="navbar-anonymous" href="https://account.cnblogs.com/signup">注册</a>
+                        <a class="navbar-anonymous" href="https://account.cnblogs.com/signin?returnUrl=https://www.cnblogs.com/">登录</a>
+                    </li>
+                </ul>
+            </nav>
+            <nav id="nav_mobile" class="navbar-mobile">
+                <ul class="navbar-list">
+                    <li class="navbar-branding">
+                        <a href="https://www.cnblogs.com/" title="开发者的网上家园"><img src="/images/logo.svg?v=2SMrXdIvlZwVoB1akyXm38WIKuTHVqvGD0CweV-B6cY" alt="博客园Logo" /></a>
+                    </li>
+                    <li class="dropdown">
+                        <div class="dropdown-button" onclick="toggleDropdownMenu()">
+                            <a href="javascript:void(0)">发现</a>
+                            <img src="/images/aggsite/pulldown-bold.svg" height="5" />
+                        </div>
+                        <div id="nav_dropdown_menu" class="dropdown-menu">
+                            <a href="https://cnblogs.vip/">会员</a>
+                            <a href="https://cnblogs.vip/store">周边</a>
+                            <a href="https://cnblogs.vip/donate">捐助</a>
+                            <a href="https://www.cnblogs.com/cmt/articles/18197617">众包</a>
+                            <a href="https://news.cnblogs.com/">新闻</a>
+                            <a href="https://q.cnblogs.com/">博问</a>
+                            <a href="https://ing.cnblogs.com/">闪存</a>
+                            <a href="https://edu.cnblogs.com/">班级</a>
+                            <a href="https://home.cnblogs.com/">园子</a>
+                            <a href="https://wz.cnblogs.com/">收藏</a>
+                            <a href="/legacy">怀旧</a>
+                        </div>
+                    </li>
+                </ul>
+                <ul class="navbar-list">
+                    <li>
+                        <form id="zzk_search_mobile" class="navbar-search" action="https://zzk.cnblogs.com/s" role="search" method="get">
+                            <input name="w" id="zzk_search_input_mobile" placeholder="搜索" type="search" autocomplete="off" tabindex="3" />
+                            <button type="submit" id="zzk_search_button_mobile">
+                                <img src="/images/aggsite/search.svg" alt="搜索" />
+                            </button>
+                        </form>
+                    </li>
+                    <li id="user_info_mobile" class="navbar-user-info dropdown">
+                        <a class="dropdown-button" href="https://home.cnblogs.com/">
+                            <img id="user_icon_mobile" class="navbar-icon avatar" />
+                        </a>
+                        <div class="dropdown-menu">
+                            <a href="https://account.cnblogs.com/settings/account">设置</a>
+                            <a href="javascript:void(0)" onclick="account.logout();">退出</a>
+                        </div>
+                    </li>
+                    <li class="navbar-anonymous" id="login_area_mobile">
+                        <a href="https://account.cnblogs.com/signup">注册</a>
+                    </li>
+                    <li class="navbar-anonymous">
+                        <a href="https://account.cnblogs.com/signin?returnUrl=https://www.cnblogs.com/">登录</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+            <div id="banner_m1" class="imagebar formobile">
+                <a href="https://cnblogs.vip/store" onclick="countCreativeClicks('M1-博客园-周边小店')" target="_blank" rel="nofollow">
+                    <img src="https://img2024.cnblogs.com/blog/35695/202410/35695-20241001224154214-530262547.jpg" onload="countCreativeImpressions('M1-博客园-周边小店')" />
+                </a>
+            </div>
+            <img src="https://assets.cnblogs.com/images/banner/q-bannerbar1.jpg" style="display:none" />
+            <a href="https://q.cnblogs.com/" target="_blank">
+                <div class="imagebar forpc" style="background-size: contain; background-image: url(https://assets.cnblogs.com/images/banner/q-bannerbar1.jpg);background-repeat: no-repeat;background-color: #2239ac;">
+                </div>
+            </a>
+        <div id="main_content" class="hero">
+            <div id="main" class="main">
+                <div id="side_nav" class="side-left tab-bar">
+                    
+<ul class="sidenav">
+            <li id="sidenav_category" class="sidenav-item ">
+                <a href="#cate-menu" title="网站分类">
+                    <img src="/images/aggsite/category.svg" />
+                    <span>分类</span>
+                </a>
+            </li>
+            <li id="sidenav_pick" class="sidenav-item ">
+                <a href="/pick/" title="精华区博文">
+                    <img src="/images/aggsite/picked.svg" />
+                    <span>精华</span>
+                </a>
+            </li>
+            <li id="sidenav_candidate" class="sidenav-item ">
+                <a href="/candidate/" title="候选区博文">
+                    <img src="/images/aggsite/candidate.svg" />
+                    <span>候选</span>
+                </a>
+            </li>
+            <li class="sidenav-splitter"></li>
+            <li id="sidenav_subscription" class="sidenav-item ">
+                <a href="/subscription" title="我订阅的博客">
+                    <img src="/images/aggsite/subscription.svg" />
+                    <span>订阅</span>
+                </a>
+            </li>
+            <li id="sidenav_following" class="sidenav-item ">
+                <a href="/following" title="我关注的园友">
+                    <img src="/images/aggsite/following.svg" />
+                    <span>关注</span>
+                </a>
+            </li>
+            <li id="sidenav_commented" class="sidenav-item ">
+                <a href="/aggsite/mycommented" title="我评论过的博文">
+                    <img src="/images/aggsite/commented.svg" />
+                    <span>我评</span>
+                </a>
+            </li>
+            <li id="sidenav_digged" class="sidenav-item ">
+                <a href="/aggsite/mydigged" title="我推荐过的博文">
+                    <img src="/images/aggsite/digged.svg" />
+                    <span>我赞</span>
+                </a>
+            </li>
+    <li id="sidenav_more" class="dropdown sidenav-item ">
+        <div class="dropdown-button">
+            <a href="javascript:void(0)">
+                <img src="/images/aggsite/more.svg" />
+                <span>更多</span>
+            </a>
+        </div>
+        <div class="dropdown-menu">
+            <a href="/cate/all">所有随笔</a>
+            <a href="/comment/">最新评论</a>
+            <a href="/cmt/">官方博客</a>
+            <a href="/skins.aspx">博客皮肤</a>
+        </div>
+    </li>
+    <li class="sidenav-splitter"></li>
+    <li class="sidenav-item feedback">
+        <a href="https://group.cnblogs.com/forum/public/" class="feedback">
+            <img src="/images/aggsite/feedback.svg" />
+            <span>反馈</span>
+        </a>
+    </li>
+    <li id="dark_switch">
+        <a href="javascript:void(0)"><img src="/images/aggsite/dark.svg" /></a>
+    </li>
+</ul>
+                </div>
+
+                <div id="main_flow" class="main-flow">
+                    <div class="card">
+
+                        <div class="card headline">
+    <ul>
+        <li>
+                <a href="https://www.cnblogs.com/hxyes/p/18440717" id="editor_pick_lnk" target="_blank" title="评论1, 推荐5, 阅读465" data-postId="18440717">
+                    <span class="headline-label">【编辑推荐】</span>记一次Razor Pages无法编译问题及解决(1/5/465)
+                </a>
+                <a href="/aggsite/headline" title="查看更多编辑推荐" class="right_more">»</a>
+        </li>
+        <li>
+                <a href="https://news.cnblogs.com/n/777266/" target="_blank" title="评论0, 推荐1, 阅读323">
+                    <span class="headline-label">【新闻头条】</span>八年都没交车成功的特斯拉，在印度经历了什么？(0/1/323)
+                </a>
+                <a href="https://news.cnblogs.com/" title="查看更多新闻" class="right_more">»</a>
+        </li>
+        <li>
+                <a href="https://www.cnblogs.com/cmt/p/18432948" target="_blank" title="评论182, 推荐121, 阅读46210">
+                    <span class="headline-label">【特别头条】</span>风雨过后见彩虹：救园成功(182/121/46210)
+                </a>
+                <a href="https://www.cnblogs.com/cmt/p/18432948" title="查看内容" class="right_more">»</a>
+        </li>
+    </ul>
+</div>
+
+                        <div id="pager_top" style="display: none"></div>
+                        <div id="post_list_tips" class="hide"></div>
+                        
+                        <div id="post_list" class="post-list">
+                            
+<svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" style="display: none">
+    <defs>
+        <g id="icon_digg" stroke-linejoin="round" fill="none"><path d="M12.197 7.005H9C10.239 3.195 8.146 3 8.146 3c-.886 0-.703.584-.77.681C7.376 5.545 5 7.005 5 7.005v5.285c0 .522.853.71 1.188.71h4.804c.452 0 .82-.987.82-.987C13 8.647 13 7.645 13 7.645c0-.695-.803-.64-.803-.64z" /><path d="M4.48 7H2.43c-.423 0-.43.324-.43.324l.423 5.336c0 .34.437.34.437.34h1.774c.37 0 .366-.225.366-.225v-5.37C5 6.995 4.48 7 4.48 7z" /></g>
+        <g id="icon_comment"><path fill="none" d="M4.25 3.5C3.56 3.5 3 4.054 3 4.738v4.957c0 .684.56 1.238 1.25 1.238h2.454L8 12.5l1.293-1.567h2.457c.69 0 1.25-.554 1.25-1.238V4.738A1.242 1.242 0 0011.751 3.5H4.25z" /><path stroke="none" d="M10.5 7.5a.5.5 0 110-1 .5.5 0 010 1zM8 7.5a.5.5 0 11.001-1.001A.5.5 0 018 7.5zm-2.5 0a.5.5 0 110-1 .5.5 0 010 1z" /></g>
+        <path id="icon_views" stroke="none" d="M7.5 5.406c-1.23 0-2.231.94-2.231 2.094 0 1.156 1 2.097 2.23 2.097S9.73 8.657 9.73 7.5c0-1.155-1-2.094-2.23-2.094zm0 3.203c-.653 0-1.184-.497-1.184-1.11 0-.611.53-1.109 1.184-1.109.653 0 1.184.498 1.184 1.11 0 .612-.531 1.11-1.184 1.11zm6.482-1.265a1.069 1.069 0 00-.03-.148.27.27 0 00-.008-.018l-.003-.007a1.072 1.072 0 00-.024-.065C12.715 4.65 10.136 3 7.5 3 4.86 3 2.285 4.645 1.094 7.09a.518.518 0 00-.034.082l-.012.023a.355.355 0 00-.026.126c-.01.052-.018.127-.019.13a.374.374 0 000 .099l.013.094a.566.566 0 00.016.1c.007.027.015.058.032.091a.92.92 0 00.022.056C2.284 10.349 4.86 12 7.5 12c2.64 0 5.211-1.64 6.399-4.078a.562.562 0 00.042-.097l.005-.012.005-.011a.519.519 0 00.028-.122l.003-.017a.672.672 0 000-.32zM7.5 11.015c-2.211 0-4.399-1.404-5.447-3.497L2.05 7.51a.136.136 0 00-.003-.015V7.49a.064.064 0 00.002-.007c1.035-2.093 3.225-3.5 5.45-3.5 2.223 0 4.41 1.404 5.442 3.493l.002.004.002.007v.007l.001.002-.004.004v.02c-1.036 2.09-3.222 3.494-5.443 3.494z" fill-rule="nonzero"></path>
+    </defs>
+</svg>
+
+    <article class="post-item" data-post-id="18449627">
+        <section class="post-item-body">
+            <div class="post-item-text">
+                <a class="post-item-title" href="https://www.cnblogs.com/eilen6316/p/18449627" target="_blank">多Master节点的k8s集群部署-完整版</a>
+                <p class="post-item-summary">
+                        <a href="https://www.cnblogs.com/eilen6316" target="_blank">
+                            <img src="https://pic.cnblogs.com/face/3506311/20240820132028.png" class="avatar" alt="博主头像" />
+                        </a>
+                    多Master节点的k8s集群部署 一、准备工作 1.准备五台主机（三台Master节点，一台Node节点，一台普通用户）如下： 角色 IP 内存 核心 磁盘 Master01 192.168.116.141 4G 4个 55G Master02 192.168.116.142 4G 4个 55G  ...
+                </p>
+            </div>
+            <footer class="post-item-foot">
+                <a href="https://www.cnblogs.com/eilen6316" class="post-item-author" target="_blank"><span>一棵树苗</span></a>
+                <span class="post-meta-item">
+                    <span>2024-10-06 23:50</span>
+                </span>
+                <a class="post-meta-item btn" href="https://www.cnblogs.com/eilen6316/p/18449627#commentform" title="评论 0">
+                    <svg width="16" height="16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_comment"></use>
+                    </svg>
+                    <span>0</span>
+                </a>
+                <a id="digg_control_18449627" title="推荐 0" class="post-meta-item btn " href="javascript:void(0)" onclick="DiggPost('eilen6316', 18449627, 829247, 1);return false;">
+                    <svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_digg"></use>
+                    </svg>
+                    <span id="digg_count_18449627">0</span>
+                </a>
+                <a class="post-meta-item btn" href="https://www.cnblogs.com/eilen6316/p/18449627" title="阅读 4">
+                    <svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_views"></use>
+                    </svg>
+                    <span>4</span>
+                </a>
+                <span id="digg_tip_18449627" class="digg-tip" style="color: red"></span>
+            </footer>
+        </section>
+        <figure>
+        </figure>
+    </article>
+    <article class="post-item" data-post-id="18449607">
+        <section class="post-item-body">
+            <div class="post-item-text">
+                <a class="post-item-title" href="https://www.cnblogs.com/ivan-uno/p/18449607" target="_blank">团队管理的两大入门心法</a>
+                <p class="post-item-summary">
+                    很久没有更新博客了，最近几年专注于技术团队的管理工作，事情一忙就放松了对自己的要求，那么就从一篇管理心得重新开始吧。 团队管理的入门心法，有两个重点，明确管理者的使命和选择合适的管理风格。 一. 管理者的使命 一个团队管理者的使命是什么？我认为有两点，“达成目标”和“发展成员”，是管理者在任何时候都 ...
+                </p>
+            </div>
+            <footer class="post-item-foot">
+                <a href="https://www.cnblogs.com/ivan-uno" class="post-item-author" target="_blank"><span>海边的Ivan</span></a>
+                <span class="post-meta-item">
+                    <span>2024-10-06 23:21</span>
+                </span>
+                <a class="post-meta-item btn" href="https://www.cnblogs.com/ivan-uno/p/18449607#commentform" title="评论 0">
+                    <svg width="16" height="16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_comment"></use>
+                    </svg>
+                    <span>0</span>
+                </a>
+                <a id="digg_control_18449607" title="推荐 0" class="post-meta-item btn " href="javascript:void(0)" onclick="DiggPost('ivan-uno', 18449607, 405697, 1);return false;">
+                    <svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_digg"></use>
+                    </svg>
+                    <span id="digg_count_18449607">0</span>
+                </a>
+                <a class="post-meta-item btn" href="https://www.cnblogs.com/ivan-uno/p/18449607" title="阅读 25">
+                    <svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_views"></use>
+                    </svg>
+                    <span>25</span>
+                </a>
+                <span id="digg_tip_18449607" class="digg-tip" style="color: red"></span>
+            </footer>
+        </section>
+        <figure>
+        </figure>
+    </article>
+    <article class="post-item" data-post-id="18449489">
+        <section class="post-item-body">
+            <div class="post-item-text">
+                <a class="post-item-title" href="https://www.cnblogs.com/dhan/p/18449489" target="_blank">Windows应急响应-QQ巨盗病毒</a>
+                <p class="post-item-summary">
+                        <a href="https://www.cnblogs.com/dhan" target="_blank">
+                            <img src="https://pic.cnblogs.com/face/3392862/20240219220421.png" class="avatar" alt="博主头像" />
+                        </a>
+                    目录病毒背景样本分析开启监控感染病毒分析病毒行为C盘文件监控D盘文件监控进程监控排查服务排查启动项排查查杀1.杀掉进程2.异常服务3.映像劫持处理4.hosts文件处理5.D盘文件删除6.其他异常排查重启排查 病毒背景 简介：Win32.PSWTroj.QQPass，名为：【QQ伪装盗号者】是一种Q ...
+                </p>
+            </div>
+            <footer class="post-item-foot">
+                <a href="https://www.cnblogs.com/dhan" class="post-item-author" target="_blank"><span>竹等寒</span></a>
+                <span class="post-meta-item">
+                    <span>2024-10-06 22:09</span>
+                </span>
+                <a class="post-meta-item btn" href="https://www.cnblogs.com/dhan/p/18449489#commentform" title="评论 3">
+                    <svg width="16" height="16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_comment"></use>
+                    </svg>
+                    <span>3</span>
+                </a>
+                <a id="digg_control_18449489" title="推荐 1" class="post-meta-item btn " href="javascript:void(0)" onclick="DiggPost('dhan', 18449489, 816977, 1);return false;">
+                    <svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_digg"></use>
+                    </svg>
+                    <span id="digg_count_18449489">1</span>
+                </a>
+                <a class="post-meta-item btn" href="https://www.cnblogs.com/dhan/p/18449489" title="阅读 50">
+                    <svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_views"></use>
+                    </svg>
+                    <span>50</span>
+                </a>
+                <span id="digg_tip_18449489" class="digg-tip" style="color: red"></span>
+            </footer>
+        </section>
+        <figure>
+        </figure>
+    </article>
+    <article class="post-item" data-post-id="18449443">
+        <section class="post-item-body">
+            <div class="post-item-text">
+                <a class="post-item-title" href="https://www.cnblogs.com/shanyou/p/18449443" target="_blank">OpenAI 发布适用于 .NET  库的稳定版本</a>
+                <p class="post-item-summary">
+                        <a href="https://www.cnblogs.com/shanyou" target="_blank">
+                            <img src="https://pic.cnblogs.com/face/510/20200828135901.png" class="avatar" alt="博主头像" />
+                        </a>
+                    OpenAI 在 6 月发布测试版后发布了其官方 .NET 库的稳定版本。它以 NuGet 包的形式提供，支持 GPT-4o 和 GPT-4o mini 等最新模型，以及完整的 OpenAI REST API。该版本包括同步和异步 API、流式聊天完成以及用于提高 API 一致性的关键性更改。开发人 ...
+                </p>
+            </div>
+            <footer class="post-item-foot">
+                <a href="https://www.cnblogs.com/shanyou" class="post-item-author" target="_blank"><span>张善友</span></a>
+                    <img class="vip-logo" src="//assets.cnblogs.com/vip.png" title="博客园VIP会员" />
+                <span class="post-meta-item">
+                    <span>2024-10-06 21:34</span>
+                </span>
+                <a class="post-meta-item btn" href="https://www.cnblogs.com/shanyou/p/18449443#commentform" title="评论 0">
+                    <svg width="16" height="16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_comment"></use>
+                    </svg>
+                    <span>0</span>
+                </a>
+                <a id="digg_control_18449443" title="推荐 0" class="post-meta-item btn " href="javascript:void(0)" onclick="DiggPost('shanyou', 18449443, 782, 1);return false;">
+                    <svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_digg"></use>
+                    </svg>
+                    <span id="digg_count_18449443">0</span>
+                </a>
+                <a class="post-meta-item btn" href="https://www.cnblogs.com/shanyou/p/18449443" title="阅读 92">
+                    <svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_views"></use>
+                    </svg>
+                    <span>92</span>
+                </a>
+                <span id="digg_tip_18449443" class="digg-tip" style="color: red"></span>
+            </footer>
+        </section>
+        <figure>
+        </figure>
+    </article>
+    <article class="post-item" data-post-id="18449335">
+        <section class="post-item-body">
+            <div class="post-item-text">
+                <a class="post-item-title" href="https://www.cnblogs.com/roseAT/p/18449335" target="_blank">浏览器中生成 OSS 令牌 | Web Crypto API</a>
+                <p class="post-item-summary">
+                        <a href="https://www.cnblogs.com/roseAT" target="_blank">
+                            <img src="https://pic.cnblogs.com/face/1504886/20190707121856.png" class="avatar" alt="博主头像" />
+                        </a>
+                    笔者写文章的时候，都会把图片通过自己搭建的一个简单站点 https://imgbed.sugarat.top/ 把图片上传到各种云的对象存储服务（OSS）上。 然后通过CDN访问，保证图片有可靠的访问速度和质量。 本着尽可能简单，减少对后端依赖的原则，上传令牌是在本地（Node.js）生成并设置一个 ...
+                </p>
+            </div>
+            <footer class="post-item-foot">
+                <a href="https://www.cnblogs.com/roseAT" class="post-item-author" target="_blank"><span>粥里有勺糖</span></a>
+                <span class="post-meta-item">
+                    <span>2024-10-06 19:59</span>
+                </span>
+                <a class="post-meta-item btn" href="https://www.cnblogs.com/roseAT/p/18449335#commentform" title="评论 0">
+                    <svg width="16" height="16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_comment"></use>
+                    </svg>
+                    <span>0</span>
+                </a>
+                <a id="digg_control_18449335" title="推荐 0" class="post-meta-item btn " href="javascript:void(0)" onclick="DiggPost('roseAT', 18449335, 465742, 1);return false;">
+                    <svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_digg"></use>
+                    </svg>
+                    <span id="digg_count_18449335">0</span>
+                </a>
+                <a class="post-meta-item btn" href="https://www.cnblogs.com/roseAT/p/18449335" title="阅读 59">
+                    <svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_views"></use>
+                    </svg>
+                    <span>59</span>
+                </a>
+                <span id="digg_tip_18449335" class="digg-tip" style="color: red"></span>
+            </footer>
+        </section>
+        <figure>
+        </figure>
+    </article>
+    <article class="post-item" data-post-id="18448855">
+        <section class="post-item-body">
+            <div class="post-item-text">
+                <a class="post-item-title" href="https://www.cnblogs.com/cyzf/p/18448855" target="_blank">（系列五）.net8 中使用Dapper搭建底层仓储连接数据库（附源码）</a>
+                <p class="post-item-summary">
+                        <a href="https://www.cnblogs.com/cyzf" target="_blank">
+                            <img src="https://pic.cnblogs.com/face/1158526/20170522154238.png" class="avatar" alt="博主头像" />
+                        </a>
+                    说明 该文章是属于OverallAuth2.0系列文章，每周更新一篇该系列文章（从0到1完成系统开发）。 该系统文章，我会尽量说的非常详细，做到不管新手、老手都能看懂。 说明：OverallAuth2.0 是一个简单、易懂、功能强大的权限+可视化流程管理系统。 友情提醒：本篇文章是属于系列文章，看该 ...
+                </p>
+            </div>
+            <footer class="post-item-foot">
+                <a href="https://www.cnblogs.com/cyzf" class="post-item-author" target="_blank"><span>陈逸子风</span></a>
+                <span class="post-meta-item">
+                    <span>2024-10-06 16:02</span>
+                </span>
+                <a class="post-meta-item btn" href="https://www.cnblogs.com/cyzf/p/18448855#commentform" title="评论 0">
+                    <svg width="16" height="16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_comment"></use>
+                    </svg>
+                    <span>0</span>
+                </a>
+                <a id="digg_control_18448855" title="推荐 1" class="post-meta-item btn " href="javascript:void(0)" onclick="DiggPost('cyzf', 18448855, 352825, 1);return false;">
+                    <svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_digg"></use>
+                    </svg>
+                    <span id="digg_count_18448855">1</span>
+                </a>
+                <a class="post-meta-item btn" href="https://www.cnblogs.com/cyzf/p/18448855" title="阅读 196">
+                    <svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_views"></use>
+                    </svg>
+                    <span>196</span>
+                </a>
+                <span id="digg_tip_18448855" class="digg-tip" style="color: red"></span>
+            </footer>
+        </section>
+        <figure>
+        </figure>
+    </article>
+    <article class="post-item" data-post-id="18448924">
+        <section class="post-item-body">
+            <div class="post-item-text">
+                <a class="post-item-title" href="https://www.cnblogs.com/juniormu/p/18448924" target="_blank">【VMware VCF】使用 SFTP 服务器备份 VCF 核心组件的配置文件。</a>
+                <p class="post-item-summary">
+                        <a href="https://www.cnblogs.com/juniormu" target="_blank">
+                            <img src="https://pic.cnblogs.com/face/2313726/20210226174827.png" class="avatar" alt="博主头像" />
+                        </a>
+                    可以定期对 VMware Cloud Foundation 环境中的相关核心组件（如 SDDC Manager、NSX Manager 以及 vCenter Server 等）创建配置备份，以防止当意外故障或数据丢失时，能够进行恢复。默认情况下，NSX Manager 组件的备份将创建并存储在 SD ...
+                </p>
+            </div>
+            <footer class="post-item-foot">
+                <a href="https://www.cnblogs.com/juniormu" class="post-item-author" target="_blank"><span>JUNIOR_MU</span></a>
+                    <img class="vip-logo" src="//assets.cnblogs.com/vip.png" title="博客园VIP会员" />
+                <span class="post-meta-item">
+                    <span>2024-10-06 13:27</span>
+                </span>
+                <a class="post-meta-item btn" href="https://www.cnblogs.com/juniormu/p/18448924#commentform" title="评论 0">
+                    <svg width="16" height="16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_comment"></use>
+                    </svg>
+                    <span>0</span>
+                </a>
+                <a id="digg_control_18448924" title="推荐 0" class="post-meta-item btn " href="javascript:void(0)" onclick="DiggPost('juniormu', 18448924, 667895, 1);return false;">
+                    <svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_digg"></use>
+                    </svg>
+                    <span id="digg_count_18448924">0</span>
+                </a>
+                <a class="post-meta-item btn" href="https://www.cnblogs.com/juniormu/p/18448924" title="阅读 73">
+                    <svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_views"></use>
+                    </svg>
+                    <span>73</span>
+                </a>
+                <span id="digg_tip_18448924" class="digg-tip" style="color: red"></span>
+            </footer>
+        </section>
+        <figure>
+        </figure>
+    </article>
+    <article class="post-item" data-post-id="18438177">
+        <section class="post-item-body">
+            <div class="post-item-text">
+                <a class="post-item-title" href="https://www.cnblogs.com/guoxiaoyu/p/18438177" target="_blank">从零开始学机器学习——网络应用</a>
+                <p class="post-item-summary">
+                        <a href="https://www.cnblogs.com/guoxiaoyu" target="_blank">
+                            <img src="https://pic.cnblogs.com/face/1423484/20230407162316.png" class="avatar" alt="博主头像" />
+                        </a>
+                    首先给大家介绍一个很好用的学习地址：https://cloudstudio.net/columns 今天，我们的主要任务是按照既定的流程再次运行模型，并将其成功加载到 Web 应用程序中，以便通过 Web 界面进行调用。最终生成的模型将能够基于 UFO 目击事件的数据和经纬度信息，推断出事件发生的城 ...
+                </p>
+            </div>
+            <footer class="post-item-foot">
+                <a href="https://www.cnblogs.com/guoxiaoyu" class="post-item-author" target="_blank"><span>努力的小雨</span></a>
+                <span class="post-meta-item">
+                    <span>2024-10-06 08:16</span>
+                </span>
+                <a class="post-meta-item btn" href="https://www.cnblogs.com/guoxiaoyu/p/18438177#commentform" title="评论 0">
+                    <svg width="16" height="16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_comment"></use>
+                    </svg>
+                    <span>0</span>
+                </a>
+                <a id="digg_control_18438177" title="推荐 0" class="post-meta-item btn " href="javascript:void(0)" onclick="DiggPost('guoxiaoyu', 18438177, 438774, 1);return false;">
+                    <svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_digg"></use>
+                    </svg>
+                    <span id="digg_count_18438177">0</span>
+                </a>
+                <a class="post-meta-item btn" href="https://www.cnblogs.com/guoxiaoyu/p/18438177" title="阅读 257">
+                    <svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_views"></use>
+                    </svg>
+                    <span>257</span>
+                </a>
+                <span id="digg_tip_18438177" class="digg-tip" style="color: red"></span>
+            </footer>
+        </section>
+        <figure>
+        </figure>
+    </article>
+    <article class="post-item" data-post-id="18448596">
+        <section class="post-item-body">
+            <div class="post-item-text">
+                <a class="post-item-title" href="https://www.cnblogs.com/yidaoliudev/p/18448596" target="_blank">c++面经系列0：开篇-c++岗位面试都会问些什么？</a>
+                <p class="post-item-summary">
+                        <a href="https://www.cnblogs.com/yidaoliudev" target="_blank">
+                            <img src="https://pic.cnblogs.com/face/3530985/20241002175752.png" class="avatar" alt="博主头像" />
+                        </a>
+                    本文是C++岗位面试经验分享系列的开篇，敬请持续关注。 在C++岗位面试中，通常首先进行技术面试，若通过则会进行HR面试。HR面试的内容先暂且略过，未来我们会有机会深入探讨，今天我们主要聚焦于技术面试的环节。 技术面试通常由同岗位的同事或技术团队的领导担任面试官。在开场交流时，可以适当地进行一些试探 ...
+                </p>
+            </div>
+            <footer class="post-item-foot">
+                <a href="https://www.cnblogs.com/yidaoliudev" class="post-item-author" target="_blank"><span>一刀流dev</span></a>
+                <span class="post-meta-item">
+                    <span>2024-10-05 22:28</span>
+                </span>
+                <a class="post-meta-item btn" href="https://www.cnblogs.com/yidaoliudev/p/18448596#commentform" title="评论 0">
+                    <svg width="16" height="16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_comment"></use>
+                    </svg>
+                    <span>0</span>
+                </a>
+                <a id="digg_control_18448596" title="推荐 1" class="post-meta-item btn " href="javascript:void(0)" onclick="DiggPost('yidaoliudev', 18448596, 832333, 1);return false;">
+                    <svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_digg"></use>
+                    </svg>
+                    <span id="digg_count_18448596">1</span>
+                </a>
+                <a class="post-meta-item btn" href="https://www.cnblogs.com/yidaoliudev/p/18448596" title="阅读 212">
+                    <svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_views"></use>
+                    </svg>
+                    <span>212</span>
+                </a>
+                <span id="digg_tip_18448596" class="digg-tip" style="color: red"></span>
+            </footer>
+        </section>
+        <figure>
+        </figure>
+    </article>
+    <article class="post-item" data-post-id="18448168">
+        <section class="post-item-body">
+            <div class="post-item-text">
+                <a class="post-item-title" href="https://www.cnblogs.com/dhan/p/18448168" target="_blank">Windows应急响应-Auto病毒</a>
+                <p class="post-item-summary">
+                        <a href="https://www.cnblogs.com/dhan" target="_blank">
+                            <img src="https://pic.cnblogs.com/face/3392862/20240219220421.png" class="avatar" alt="博主头像" />
+                        </a>
+                    目录应急背景分析样本开启监控感染病毒查看监控分析病毒行为1.autorun.inf分析2.异常连接3.进程排查4.启动项排查查杀1.先删掉autorun.inf文件2.使用xuetr杀掉进程3.启动项删除重启排查入侵排查正常流程 应急背景 运维人员准备通过windows共享文档方式为公司员工下发软件 ...
+                </p>
+            </div>
+            <footer class="post-item-foot">
+                <a href="https://www.cnblogs.com/dhan" class="post-item-author" target="_blank"><span>竹等寒</span></a>
+                <span class="post-meta-item">
+                    <span>2024-10-05 17:48</span>
+                </span>
+                <a class="post-meta-item btn" href="https://www.cnblogs.com/dhan/p/18448168#commentform" title="评论 2">
+                    <svg width="16" height="16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_comment"></use>
+                    </svg>
+                    <span>2</span>
+                </a>
+                <a id="digg_control_18448168" title="推荐 1" class="post-meta-item btn " href="javascript:void(0)" onclick="DiggPost('dhan', 18448168, 816977, 1);return false;">
+                    <svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_digg"></use>
+                    </svg>
+                    <span id="digg_count_18448168">1</span>
+                </a>
+                <a class="post-meta-item btn" href="https://www.cnblogs.com/dhan/p/18448168" title="阅读 394">
+                    <svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_views"></use>
+                    </svg>
+                    <span>394</span>
+                </a>
+                <span id="digg_tip_18448168" class="digg-tip" style="color: red"></span>
+            </footer>
+        </section>
+        <figure>
+        </figure>
+    </article>
+    <article class="post-item" data-post-id="18448025">
+        <section class="post-item-body">
+            <div class="post-item-text">
+                <a class="post-item-title" href="https://www.cnblogs.com/VAllen/p/18448025/build-and-install-pytorch3d-on-the-windows" target="_blank">在Windows平台使用源码编译和安装PyTorch3D指定版本</a>
+                <p class="post-item-summary">
+                        <a href="https://www.cnblogs.com/VAllen" target="_blank">
+                            <img src="https://pic.cnblogs.com/face/402416/20190919182117.png" class="avatar" alt="博主头像" />
+                        </a>
+                    最近在部署 SyncTalk 虚拟数字人项目时，需要安装很多依赖项，在执行到pip install --no-index --no-cache-dir pytorch3d -f https://dl.fbaipublicfiles.com/pytorch3d/packaging/wheels/py3 ...
+                </p>
+            </div>
+            <footer class="post-item-foot">
+                <a href="https://www.cnblogs.com/VAllen" class="post-item-author" target="_blank"><span>VAllen</span></a>
+                <span class="post-meta-item">
+                    <span>2024-10-05 17:12</span>
+                </span>
+                <a class="post-meta-item btn" href="https://www.cnblogs.com/VAllen/p/18448025/build-and-install-pytorch3d-on-the-windows#commentform" title="评论 0">
+                    <svg width="16" height="16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_comment"></use>
+                    </svg>
+                    <span>0</span>
+                </a>
+                <a id="digg_control_18448025" title="推荐 0" class="post-meta-item btn " href="javascript:void(0)" onclick="DiggPost('VAllen', 18448025, 116853, 1);return false;">
+                    <svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_digg"></use>
+                    </svg>
+                    <span id="digg_count_18448025">0</span>
+                </a>
+                <a class="post-meta-item btn" href="https://www.cnblogs.com/VAllen/p/18448025/build-and-install-pytorch3d-on-the-windows" title="阅读 130">
+                    <svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_views"></use>
+                    </svg>
+                    <span>130</span>
+                </a>
+                <span id="digg_tip_18448025" class="digg-tip" style="color: red"></span>
+            </footer>
+        </section>
+        <figure>
+        </figure>
+    </article>
+    <article class="post-item" data-post-id="18447918">
+        <section class="post-item-body">
+            <div class="post-item-text">
+                <a class="post-item-title" href="https://www.cnblogs.com/XY-Heruo/p/18447918" target="_blank">[kubernetes]二进制方式部署单机k8s-v1.30.5</a>
+                <p class="post-item-summary">
+                        <a href="https://www.cnblogs.com/XY-Heruo" target="_blank">
+                            <img src="https://pic.cnblogs.com/face/1237275/20201128134246.png" class="avatar" alt="博主头像" />
+                        </a>
+                    前言 之前在单机测试k8s的kind最近故障了，虚拟机运行个几分钟后就宕机了，不知道是根因是什么，而且kind部署k8s不太好做一些个性化配置，干脆用二进制方式重新搭一个单机k8s。 因为是用来开发测试的，所以control-panel就不做高可用了，etcd+apiserver+controlle ...
+                </p>
+            </div>
+            <footer class="post-item-foot">
+                <a href="https://www.cnblogs.com/XY-Heruo" class="post-item-author" target="_blank"><span>花酒锄作田</span></a>
+                <span class="post-meta-item">
+                    <span>2024-10-05 15:55</span>
+                </span>
+                <a class="post-meta-item btn" href="https://www.cnblogs.com/XY-Heruo/p/18447918#commentform" title="评论 0">
+                    <svg width="16" height="16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_comment"></use>
+                    </svg>
+                    <span>0</span>
+                </a>
+                <a id="digg_control_18447918" title="推荐 2" class="post-meta-item btn " href="javascript:void(0)" onclick="DiggPost('XY-Heruo', 18447918, 467653, 1);return false;">
+                    <svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_digg"></use>
+                    </svg>
+                    <span id="digg_count_18447918">2</span>
+                </a>
+                <a class="post-meta-item btn" href="https://www.cnblogs.com/XY-Heruo/p/18447918" title="阅读 113">
+                    <svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_views"></use>
+                    </svg>
+                    <span>113</span>
+                </a>
+                <span id="digg_tip_18447918" class="digg-tip" style="color: red"></span>
+            </footer>
+        </section>
+        <figure>
+        </figure>
+    </article>
+    <article class="post-item" data-post-id="18447646">
+        <section class="post-item-body">
+            <div class="post-item-text">
+                <a class="post-item-title" href="https://www.cnblogs.com/juniormu/p/18447646" target="_blank">【VMware VCF】使用 PowerVCF 连接和管理 VMware Cloud Foundation 环境。</a>
+                <p class="post-item-summary">
+                        <a href="https://www.cnblogs.com/juniormu" target="_blank">
+                            <img src="https://pic.cnblogs.com/face/2313726/20210226174827.png" class="avatar" alt="博主头像" />
+                        </a>
+                    VMware 有一个非常强大的命令行工具叫 PowerCLI，该工具是基于 PowerShell 开发的模块，主要用于在 Windows 环境中连接和管理传统虚拟化解决方案，比如 vSphere、vSAN 以及 NSX 等。之所以 PowerCLI 非常强大，是因为它几乎可以实现这些解决方案 WEB ...
+                </p>
+            </div>
+            <footer class="post-item-foot">
+                <a href="https://www.cnblogs.com/juniormu" class="post-item-author" target="_blank"><span>JUNIOR_MU</span></a>
+                    <img class="vip-logo" src="//assets.cnblogs.com/vip.png" title="博客园VIP会员" />
+                <span class="post-meta-item">
+                    <span>2024-10-05 15:41</span>
+                </span>
+                <a class="post-meta-item btn" href="https://www.cnblogs.com/juniormu/p/18447646#commentform" title="评论 0">
+                    <svg width="16" height="16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_comment"></use>
+                    </svg>
+                    <span>0</span>
+                </a>
+                <a id="digg_control_18447646" title="推荐 0" class="post-meta-item btn " href="javascript:void(0)" onclick="DiggPost('juniormu', 18447646, 667895, 1);return false;">
+                    <svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_digg"></use>
+                    </svg>
+                    <span id="digg_count_18447646">0</span>
+                </a>
+                <a class="post-meta-item btn" href="https://www.cnblogs.com/juniormu/p/18447646" title="阅读 52">
+                    <svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_views"></use>
+                    </svg>
+                    <span>52</span>
+                </a>
+                <span id="digg_tip_18447646" class="digg-tip" style="color: red"></span>
+            </footer>
+        </section>
+        <figure>
+        </figure>
+    </article>
+    <article class="post-item" data-post-id="18447779">
+        <section class="post-item-body">
+            <div class="post-item-text">
+                <a class="post-item-title" href="https://www.cnblogs.com/learnhow/p/18447779" target="_blank">大模型推理框架llama.cpp开发流程和常用函数介绍</a>
+                <p class="post-item-summary">
+                        <a href="https://www.cnblogs.com/learnhow" target="_blank">
+                            <img src="https://pic.cnblogs.com/face/871676/20200111155209.png" class="avatar" alt="博主头像" />
+                        </a>
+                    llama.cpp是一个高性能的CPU/GPU大语言模型推理框架，适用于消费级设备或边缘设备。开发者可以通过工具将各类开源大语言模型转换并量化成gguf格式的文件，然后通过llama.cpp实现本地推理。经过我的调研，相比较其它大模型落地方案，中小型研发企业使用llama.cpp可能是唯一的产品落地 ...
+                </p>
+            </div>
+            <footer class="post-item-foot">
+                <a href="https://www.cnblogs.com/learnhow" class="post-item-author" target="_blank"><span>冷豪</span></a>
+                    <img class="vip-logo" src="//assets.cnblogs.com/vip.png" title="博客园VIP会员" />
+                <span class="post-meta-item">
+                    <span>2024-10-05 14:56</span>
+                </span>
+                <a class="post-meta-item btn" href="https://www.cnblogs.com/learnhow/p/18447779#commentform" title="评论 0">
+                    <svg width="16" height="16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_comment"></use>
+                    </svg>
+                    <span>0</span>
+                </a>
+                <a id="digg_control_18447779" title="推荐 0" class="post-meta-item btn " href="javascript:void(0)" onclick="DiggPost('learnhow', 18447779, 261512, 1);return false;">
+                    <svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_digg"></use>
+                    </svg>
+                    <span id="digg_count_18447779">0</span>
+                </a>
+                <a class="post-meta-item btn" href="https://www.cnblogs.com/learnhow/p/18447779" title="阅读 109">
+                    <svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_views"></use>
+                    </svg>
+                    <span>109</span>
+                </a>
+                <span id="digg_tip_18447779" class="digg-tip" style="color: red"></span>
+            </footer>
+        </section>
+        <figure>
+        </figure>
+    </article>
+    <article class="post-item" data-post-id="18447703">
+        <section class="post-item-body">
+            <div class="post-item-text">
+                <a class="post-item-title" href="https://www.cnblogs.com/eilen6316/p/18447703" target="_blank">单Master节点的k8s集群部署-完整版</a>
+                <p class="post-item-summary">
+                        <a href="https://www.cnblogs.com/eilen6316" target="_blank">
+                            <img src="https://pic.cnblogs.com/face/3506311/20240820132028.png" class="avatar" alt="博主头像" />
+                        </a>
+                    K8S 安装步骤 一、准备工作 1.准备三台主机（一台Master节点，两台Node节点）如下： 角色 IP 内存 核心 磁盘 Master 192.168.116.131 4G 4个 55G Node01 192.168.116.132 4G 4个 55G Node02 192.168.116.1 ...
+                </p>
+            </div>
+            <footer class="post-item-foot">
+                <a href="https://www.cnblogs.com/eilen6316" class="post-item-author" target="_blank"><span>一棵树苗</span></a>
+                <span class="post-meta-item">
+                    <span>2024-10-05 11:18</span>
+                </span>
+                <a class="post-meta-item btn" href="https://www.cnblogs.com/eilen6316/p/18447703#commentform" title="评论 0">
+                    <svg width="16" height="16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_comment"></use>
+                    </svg>
+                    <span>0</span>
+                </a>
+                <a id="digg_control_18447703" title="推荐 3" class="post-meta-item btn " href="javascript:void(0)" onclick="DiggPost('eilen6316', 18447703, 829247, 1);return false;">
+                    <svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_digg"></use>
+                    </svg>
+                    <span id="digg_count_18447703">3</span>
+                </a>
+                <a class="post-meta-item btn" href="https://www.cnblogs.com/eilen6316/p/18447703" title="阅读 177">
+                    <svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_views"></use>
+                    </svg>
+                    <span>177</span>
+                </a>
+                <span id="digg_tip_18447703" class="digg-tip" style="color: red"></span>
+            </footer>
+        </section>
+        <figure>
+        </figure>
+    </article>
+    <article class="post-item" data-post-id="18447676">
+        <section class="post-item-body">
+            <div class="post-item-text">
+                <a class="post-item-title" href="https://www.cnblogs.com/sesametech-dotnet/p/18447676" target="_blank">使用ValueConverters扩展实现枚举控制页面的显示</a>
+                <p class="post-item-summary">
+                        <a href="https://www.cnblogs.com/sesametech-dotnet" target="_blank">
+                            <img src="https://pic.cnblogs.com/face/1746998/20190720093715.png" class="avatar" alt="博主头像" />
+                        </a>
+                    1、ValueConverters 本库包含了IValueConverter接口的的最常用的实现，ValueConverters用于从视图到视图模型的值得转换，某些情况下，可用进行反向转换。里面有一些抽象类、模板类的定义，可以继承这些类实现一些自己想要实现的功能，方便快速。像BoolToValueC ...
+                </p>
+            </div>
+            <footer class="post-item-foot">
+                <a href="https://www.cnblogs.com/sesametech-dotnet" class="post-item-author" target="_blank"><span>芝麻科技</span></a>
+                <span class="post-meta-item">
+                    <span>2024-10-05 11:14</span>
+                </span>
+                <a class="post-meta-item btn" href="https://www.cnblogs.com/sesametech-dotnet/p/18447676#commentform" title="评论 0">
+                    <svg width="16" height="16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_comment"></use>
+                    </svg>
+                    <span>0</span>
+                </a>
+                <a id="digg_control_18447676" title="推荐 2" class="post-meta-item btn " href="javascript:void(0)" onclick="DiggPost('sesametech-dotnet', 18447676, 528580, 1);return false;">
+                    <svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_digg"></use>
+                    </svg>
+                    <span id="digg_count_18447676">2</span>
+                </a>
+                <a class="post-meta-item btn" href="https://www.cnblogs.com/sesametech-dotnet/p/18447676" title="阅读 132">
+                    <svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_views"></use>
+                    </svg>
+                    <span>132</span>
+                </a>
+                <span id="digg_tip_18447676" class="digg-tip" style="color: red"></span>
+            </footer>
+        </section>
+        <figure>
+        </figure>
+    </article>
+    <article class="post-item" data-post-id="18447537">
+        <section class="post-item-body">
+            <div class="post-item-text">
+                <a class="post-item-title" href="https://www.cnblogs.com/chenhan-winddevil/p/18447537" target="_blank">[rCore学习笔记 029] 动态内存分配器实现-以buddy_system_allocator源码为例</a>
+                <p class="post-item-summary">
+                        <a href="https://www.cnblogs.com/chenhan-winddevil" target="_blank">
+                            <img src="https://pic.cnblogs.com/face/3071041/20240709192840.png" class="avatar" alt="博主头像" />
+                        </a>
+                    在上一部分,我们讲了动态内存分配器的原理是维护一个堆,而且是实现各种连续内存分配方法. 但是上一部分是直接通过引用了buddy_system_allocator来解决的问题. 那么对于内存分配算法有兴趣的我,还是决定看一下源码,总之人是咸鱼但是还是需要有梦想. 人生这么不顺,若是连梦想都没有了,可能 ...
+                </p>
+            </div>
+            <footer class="post-item-foot">
+                <a href="https://www.cnblogs.com/chenhan-winddevil" class="post-item-author" target="_blank"><span>winddevil</span></a>
+                <span class="post-meta-item">
+                    <span>2024-10-05 01:00</span>
+                </span>
+                <a class="post-meta-item btn" href="https://www.cnblogs.com/chenhan-winddevil/p/18447537#commentform" title="评论 0">
+                    <svg width="16" height="16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_comment"></use>
+                    </svg>
+                    <span>0</span>
+                </a>
+                <a id="digg_control_18447537" title="推荐 0" class="post-meta-item btn " href="javascript:void(0)" onclick="DiggPost('chenhan-winddevil', 18447537, 826425, 1);return false;">
+                    <svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_digg"></use>
+                    </svg>
+                    <span id="digg_count_18447537">0</span>
+                </a>
+                <a class="post-meta-item btn" href="https://www.cnblogs.com/chenhan-winddevil/p/18447537" title="阅读 100">
+                    <svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_views"></use>
+                    </svg>
+                    <span>100</span>
+                </a>
+                <span id="digg_tip_18447537" class="digg-tip" style="color: red"></span>
+            </footer>
+        </section>
+        <figure>
+        </figure>
+    </article>
+    <article class="post-item" data-post-id="18447212">
+        <section class="post-item-body">
+            <div class="post-item-text">
+                <a class="post-item-title" href="https://www.cnblogs.com/hassle/p/18447212" target="_blank">ROS基础入门——实操教程</a>
+                <p class="post-item-summary">
+                        <a href="https://www.cnblogs.com/hassle" target="_blank">
+                            <img src="https://pic.cnblogs.com/face/3382553/20240123181427.png" class="avatar" alt="博主头像" />
+                        </a>
+                    ROS基础入门——实操教程 前言 本教程实操为主，少说书。可供参考的文档中详细的记录了ROS的实操和理论，只是过于详细繁杂了，看得脑壳疼，于是做了这个笔记。 Ruby Rose，放在这里相当合理 本文初编辑于2024年10月4日 CSDN主页：https://blog.csdn.net/rvdgds ...
+                </p>
+            </div>
+            <footer class="post-item-foot">
+                <a href="https://www.cnblogs.com/hassle" class="post-item-author" target="_blank"><span>这可就有点麻烦了</span></a>
+                <span class="post-meta-item">
+                    <span>2024-10-04 20:27</span>
+                </span>
+                <a class="post-meta-item btn" href="https://www.cnblogs.com/hassle/p/18447212#commentform" title="评论 0">
+                    <svg width="16" height="16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_comment"></use>
+                    </svg>
+                    <span>0</span>
+                </a>
+                <a id="digg_control_18447212" title="推荐 1" class="post-meta-item btn " href="javascript:void(0)" onclick="DiggPost('hassle', 18447212, 815852, 1);return false;">
+                    <svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_digg"></use>
+                    </svg>
+                    <span id="digg_count_18447212">1</span>
+                </a>
+                <a class="post-meta-item btn" href="https://www.cnblogs.com/hassle/p/18447212" title="阅读 338">
+                    <svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_views"></use>
+                    </svg>
+                    <span>338</span>
+                </a>
+                <span id="digg_tip_18447212" class="digg-tip" style="color: red"></span>
+            </footer>
+        </section>
+        <figure>
+        </figure>
+    </article>
+    <article class="post-item" data-post-id="18447206">
+        <section class="post-item-body">
+            <div class="post-item-text">
+                <a class="post-item-title" href="https://www.cnblogs.com/LINGX5/p/18447206" target="_blank">红日靶机（三）笔记</a>
+                <p class="post-item-summary">
+                        <a href="https://www.cnblogs.com/LINGX5" target="_blank">
+                            <img src="https://pic.cnblogs.com/face/2769156/20230917101541.png" class="avatar" alt="博主头像" />
+                        </a>
+                    VulnStack-红日靶机三 概述 相交于前边两个靶场环境，靶场三的难度还是稍难一点，有很多兔子洞，这就考验我们对已有信息的取舍和试错，以及对渗透测试优先级的判断。涉及到对数据库操作的试错，对 joomla 框架 cve 的快速学习，php 中 用到disabled_function 的 bypa ...
+                </p>
+            </div>
+            <footer class="post-item-foot">
+                <a href="https://www.cnblogs.com/LINGX5" class="post-item-author" target="_blank"><span>Ling-X5</span></a>
+                <span class="post-meta-item">
+                    <span>2024-10-04 20:18</span>
+                </span>
+                <a class="post-meta-item btn" href="https://www.cnblogs.com/LINGX5/p/18447206#commentform" title="评论 0">
+                    <svg width="16" height="16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_comment"></use>
+                    </svg>
+                    <span>0</span>
+                </a>
+                <a id="digg_control_18447206" title="推荐 0" class="post-meta-item btn " href="javascript:void(0)" onclick="DiggPost('LINGX5', 18447206, 818535, 1);return false;">
+                    <svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_digg"></use>
+                    </svg>
+                    <span id="digg_count_18447206">0</span>
+                </a>
+                <a class="post-meta-item btn" href="https://www.cnblogs.com/LINGX5/p/18447206" title="阅读 110">
+                    <svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_views"></use>
+                    </svg>
+                    <span>110</span>
+                </a>
+                <span id="digg_tip_18447206" class="digg-tip" style="color: red"></span>
+            </footer>
+        </section>
+        <figure>
+        </figure>
+    </article>
+    <article class="post-item" data-post-id="18446492">
+        <section class="post-item-body">
+            <div class="post-item-text">
+                <a class="post-item-title" href="https://www.cnblogs.com/juniormu/p/18446492" target="_blank">【VMware VCF】使用 SoS 实用程序检查 VCF 环境的运行状态以及收集相关组件的日志信息。</a>
+                <p class="post-item-summary">
+                        <a href="https://www.cnblogs.com/juniormu" target="_blank">
+                            <img src="https://pic.cnblogs.com/face/2313726/20210226174827.png" class="avatar" alt="博主头像" />
+                        </a>
+                    VMware Cloud Foundation 解决方案中有一个叫 Supportability and Serviceability（SoS）可支持性和可维护性的实用程序，可能你在初始构建 VCF 管理域的时候使用过这个工具，当时使用这个工具在 VMware Cloud Builder 虚拟机中将 ...
+                </p>
+            </div>
+            <footer class="post-item-foot">
+                <a href="https://www.cnblogs.com/juniormu" class="post-item-author" target="_blank"><span>JUNIOR_MU</span></a>
+                    <img class="vip-logo" src="//assets.cnblogs.com/vip.png" title="博客园VIP会员" />
+                <span class="post-meta-item">
+                    <span>2024-10-04 18:25</span>
+                </span>
+                <a class="post-meta-item btn" href="https://www.cnblogs.com/juniormu/p/18446492#commentform" title="评论 0">
+                    <svg width="16" height="16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_comment"></use>
+                    </svg>
+                    <span>0</span>
+                </a>
+                <a id="digg_control_18446492" title="推荐 0" class="post-meta-item btn " href="javascript:void(0)" onclick="DiggPost('juniormu', 18446492, 667895, 1);return false;">
+                    <svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_digg"></use>
+                    </svg>
+                    <span id="digg_count_18446492">0</span>
+                </a>
+                <a class="post-meta-item btn" href="https://www.cnblogs.com/juniormu/p/18446492" title="阅读 61">
+                    <svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                        <use xlink:href="#icon_views"></use>
+                    </svg>
+                    <span>61</span>
+                </a>
+                <span id="digg_tip_18446492" class="digg-tip" style="color: red"></span>
+            </footer>
+        </section>
+        <figure>
+        </figure>
+    </article>
+
+
+                        </div>
+                        <script type="text/javascript">
+                            var aggSiteModel = {"CategoryType":"SiteHome","ParentCategoryId":0,"CategoryId":808,"PageIndex":1,"TotalPostCount":2000,"ItemListActionName":"AggSitePostList"};
+                        </script>
+                        <div id="pager_bottom">
+<div id="paging_block"><div class="pager"><a href="/" class="p_1 current" onclick="aggSite.loadCategoryPostList(1,20);buildPaging(1);return false;">1</a><a href="/sitehome/p/2" class="p_2 middle" onclick="aggSite.loadCategoryPostList(2,20);buildPaging(2);return false;">2</a><a href="/sitehome/p/3" class="p_3 middle" onclick="aggSite.loadCategoryPostList(3,20);buildPaging(3);return false;">3</a><span class="ellipsis">···</span><a href="/sitehome/p/100" class="p_100 last" onclick="aggSite.loadCategoryPostList(100,20);buildPaging(100);return false;">100</a><a href="/sitehome/p/2" onclick="aggSite.loadCategoryPostList(2,20);buildPaging(2);return false;">&gt;</a></div></div><script type="text/javascript">var pagingBuider={"OnlyLinkText":false,"TotalCount":2000,"PageIndex":1,"PageSize":20,"ShowPageCount":1,"SkipCount":0,"UrlFormat":"/sitehome/p/{0}","OnClickJsFunc":"aggSite.loadCategoryPostList()","FirstPageLink":"/","AjaxUrl":"/AggSite/Pager","AjaxCallbak":null,"TopPagerId":"pager_top","IsRenderScript":true};function buildPaging(pageIndex){pagingBuider.PageIndex=pageIndex;$.ajax({url:pagingBuider.AjaxUrl,data:JSON.stringify(pagingBuider),type:'post',dataType:'text',contentType:'application/json; charset=utf-8',success:function (data) { $('#paging_block').html(data); var pagerTop=$('#pager_top');if(pageIndex>1){$(pagerTop).html(data).show();}else{$(pagerTop).hide();}}});}</script>
+                        </div>
+                    </div>
+                    <div id="site_categories_wrapper">
+                        <div id="site_categories_card"></div>
+                    </div>
+                </div>
+
+                <div id="side_right" class="side-right card-list sidebar"></div>
+            </div>
+        </div>
+        <footer id="footer" class="footer">
+            <div class="ally-link">
+    赞助商：<a href="https://ishell.cc/" target="_blank">图奕网络</a>
+</div>
+<div id="friend_link" class="link-list friend-link">
+    
+    友情链接：
+    <a href="//www.aliyun.com" target="_blank">阿里云</a>
+    <a href="//cloud.tencent.com/?cps_key=6a15b90f1178f38fb09b07f16943cf3e" target="_blank">腾讯云</a>
+    <a href="//www.ctyun.cn/" target="_blank">天翼云</a>
+    <a href="//www.chinaz.com/" target="_blank">站长之家</a>
+    <a href="//wetest.qq.com/?from=links_cnblogs" target="_blank">腾讯WeTest</a>
+    <a href="//aiweibang.com" target="_blank">爱微帮</a>
+</div>
+
+            <div class="footer-splitter"></div>
+            <div id="footer_bottom">
+                <div class="poweredby">Powered by .NET 8.0 on Kubernetes</div>
+                <div class="about"><a href="//about.cnblogs.com/">关于博客园</a><a href="//about.cnblogs.com/contact">联系我们</a><a href="//about.cnblogs.com/bd">商务合作</a><a href="https://www.cnblogs.com/cmt/p/18333440">赞助</a><span>&copy;2004-2024</span><a href="https://www.cnblogs.com/">博客园</a><span>保留所有权利</span><a href="https://beian.miit.gov.cn" target="_blank">浙ICP备2021040463号-3</a></div>
+                <div class="beian"><a target="_blank" href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=33010602011771" style="display:inline-block;text-decoration:none;height:20px;line-height:20px;"><img src="//assets.cnblogs.com/images/ghs.png" style="float:left;" /><p style="float:left;height:20px;line-height:20px;margin: 0px 0px 0px 5px; color:#939393;">浙公网安备 33010602011771号</p></a></div>
+                <div class="report-contact">举报电话：0571-88079867，举报邮箱：contact@cnblogs.com <a href="http://www.shjbzx.cn" target="_blank"><img src="/images/jblogo.png?v=20200730" alt="" /></a></div>
+            </div>
+        </footer>
+        
+    </div>
+    <input type="hidden" id="antiforgery_token" />
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M95P3TTWJZ"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-M95P3TTWJZ');
+</script>
+<script defer src="https://hm.baidu.com/hm.js?866c9be12d4a814454792b1fd0fed295"></script>
+</body>
+</html>

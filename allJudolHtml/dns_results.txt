@@ -1,0 +1,126 @@
+URL: hqfucks.com, Error: HTTPSConnectionPool(host='hqfucks.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1006)')))
+URL: mrjudi.com, Error: Failed to query DNS A from host 'mrjudi.com' (rcode = SERVFAIL
+URL: agensabungayam.com, Error: HTTPSConnectionPool(host='agensabungayam.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1006)')))
+URL: besarkecil.com, Error: HTTPSConnectionPool(host='besarkecil.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<requests_doh.connector.default.DoHHTTPSConnection object at 0x0000023F7CEEF990>, 'Connection to besarkecil.com timed out. (connect timeout=None)'))
+URL: chlins.com, Error: HTTPSConnectionPool(host='chlins.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<requests_doh.connector.default.DoHHTTPSConnection object at 0x0000023F7CF8CDD0>, 'Connection to chlins.com timed out. (connect timeout=None)'))
+URL: ozawadvd2.blogspot.com, Error: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+URL: download-video-sex.blogspot.com, Error: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+URL: bokepkorea.net, Error: Failed to query DNS A from host 'bokepkorea.net' (rcode = NXDOMAIN
+URL: imzers.org, Error: HTTPSConnectionPool(host='imzers.org', port=443): Max retries exceeded with url: / (Caused by NewConnectionError('<requests_doh.connector.default.DoHHTTPSConnection object at 0x0000023F7CF60410>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+URL: obatkuat-pelangsing.com, Error: Failed to query DNS A from host 'obatkuat-pelangsing.com' (rcode = NXDOMAIN
+URL: hoodamateurs.com, Error: HTTPSConnectionPool(host='hoodamateurs.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1006)')))
+URL: gayskinnygeeks.tumblr.com, Error: HTTPSConnectionPool(host='gayskinnygeeks.tumblr.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1006)')))
+URL: rajapokeronline88.com, Status Code: 521
+URL: undian-ptmkios2015.blogspot.com, Status Code: 404
+URL: promo-mkios2015.jimdo.com, Status Code: 403
+URL: yourtube.xxx, Error: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+URL: blackonasianblog.com, Error: HTTPSConnectionPool(host='blackonasianblog.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1006)')))
+URL: indobokep.heck.in, Error: HTTPSConnectionPool(host='indobokep.heck.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'indobokep.heck.in'. (_ssl.c:1006)")))
+URL: entot.net, Error: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+URL: xljakarta.jimdo.com, Status Code: 403
+URL: pornvideoxo.com, Error: HTTPSConnectionPool(host='pornvideoxo.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1006)')))
+URL: agenindo.com, Error: HTTPSConnectionPool(host='agenindo.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1006)')))
+URL: teenxxxgirls.com, Error: Failed to query DNS A from host 'teenxxxgirls.com' (rcode = NXDOMAIN
+URL: frankyoung.net, Error: Failed to query DNS A from host 'frankyoung.net' (rcode = NXDOMAIN
+URL: undian-ptmkios2015.blogspot.com, Error: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+URL: jeffrychandra14.blogspot.com, Status Code: 200
+URL: bioskep.com, Error: HTTPSConnectionPool(host='bioskep.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1006)')))
+URL: ganduhereforanalfuck.peperonity.com, Error: Failed to query DNS A from host 'ganduhereforanalfuck.peperonity.com' (rcode = NXDOMAIN
+URL: video3.hexat.com, Error: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+URL: jaemblink.sexyhot.41.peperonity.com, Error: Failed to query DNS A from host 'jaemblink.sexyhot.41.peperonity.com' (rcode = NXDOMAIN
+URL: ipoker8.com, Status Code: 200
+URL: x3stories.blogspot.com, Error: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+URL: anangaya.peperonity.com, Error: Failed to query DNS A from host 'anangaya.peperonity.com' (rcode = NXDOMAIN
+URL: aganbokep.com, Status Code: 200
+URL: asian4.carrieshosting.com, Error: HTTPSConnectionPool(host='asian4.carrieshosting.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1006)')))
+URL: kenakcipokcewek.blogspot.com, Error: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+URL: maturegayclips.com, Error: HTTPSConnectionPool(host='maturegayclips.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1006)')))
+URL: jepara-klasik.com, Error: Failed to query DNS A from host 'jepara-klasik.com' (rcode = NXDOMAIN
+URL: pornmaki.com, Error: HTTPSConnectionPool(host='pornmaki.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1006)')))
+URL: plaintube.com, Error: DNS server https://dns.google/dns-query returned empty results from host 'plaintube.com'
+URL: juragantomatcollection.blogspot.com, Error: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+URL: corroe.wordpress.com, Status Code: 200
+URL: imnude.peperonity.com, Error: Failed to query DNS A from host 'imnude.peperonity.com' (rcode = NXDOMAIN
+URL: dewa-bokeper.com, Error: Failed to query DNS A from host 'dewa-bokeper.com' (rcode = NXDOMAIN
+URL: hokibet78.com, Error: HTTPSConnectionPool(host='hokibet78.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<requests_doh.connector.default.DoHHTTPSConnection object at 0x0000023F7CF7CA90>, 'Connection to hokibet78.com timed out. (connect timeout=None)'))
+URL: milfpictures.com, Error: HTTPSConnectionPool(host='milfpictures.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError('<requests_doh.connector.default.DoHHTTPSConnection object at 0x0000023F7CF6D310>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+URL: urbanfreakcam.com, Error: HTTPSConnectionPool(host='urbanfreakcam.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1006)')))
+URL: vidsfucker2.com, Error: Failed to query DNS A from host 'vidsfucker2.com' (rcode = NXDOMAIN
+URL: sluttyred.com, Error: HTTPSConnectionPool(host='sluttyred.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1006)')))
+URL: seputarcerita17.blogspot.com, Error: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+URL: dadsanddudes.com, Error: HTTPSConnectionPool(host='dadsanddudes.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<requests_doh.connector.default.DoHHTTPSConnection object at 0x0000023F7CFC2B50>, 'Connection to dadsanddudes.com timed out. (connect timeout=None)'))
+URL: cfnmpics.com, Error: HTTPSConnectionPool(host='cfnmpics.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1006)')))
+URL: golcash.com, Status Code: 200
+URL: pokerepublik.com, Error: Failed to query DNS A from host 'pokerepublik.com' (rcode = NXDOMAIN
+URL: obatkuatalong.com, Error: Failed to query DNS A from host 'obatkuatalong.com' (rcode = NXDOMAIN
+URL: bokepdo.wapblast.com, Error: HTTPSConnectionPool(host='bokepdo.wapblast.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'bokepdo.wapblast.com'. (_ssl.c:1006)")))
+URL: cyberbola.co, Error: HTTPSConnectionPool(host='cyberbola.co', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1006)')))
+URL: fygayporn.tumblr.com, Error: HTTPSConnectionPool(host='fygayporn.tumblr.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1006)')))
+URL: hentairelief.com, Error: HTTPSConnectionPool(host='hentairelief.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))
+URL: hot-gay-movies.com, Error: Failed to query DNS A from host 'hot-gay-movies.com' (rcode = NXDOMAIN
+URL: amateur-sex-files.com, Error: Failed to query DNS A from host 'amateur-sex-files.com' (rcode = NXDOMAIN
+URL: blacksondaddies.com, Error: HTTPSConnectionPool(host='blacksondaddies.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1006)')))
+URL: terbaruindonesia.com, Error: Failed to query DNS A from host 'terbaruindonesia.com' (rcode = NXDOMAIN
+URL: mygirlfriendpornvids.com, Error: Failed to query DNS A from host 'mygirlfriendpornvids.com' (rcode = NXDOMAIN
+URL: javtv.org, Error: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+URL: recordhim.com, Error: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+URL: kenny88.xtgem.com, Error: HTTPSConnectionPool(host='kenny88.xtgem.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1006)')))
+URL: ngentit.com, Error: Failed to query DNS A from host 'ngentit.com' (rcode = NXDOMAIN
+URL: av69.tv, Error: HTTPSConnectionPool(host='av69.tv', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1006)')))
+URL: filipinamaid.org, Error: Failed to query DNS A from host 'filipinamaid.org' (rcode = NXDOMAIN
+URL: vuku.tv, Error: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+URL: realporngirlz.com, Error: Failed to query DNS A from host 'realporngirlz.com' (rcode = NXDOMAIN
+URL: freeasianporn.tv, Error: HTTPSConnectionPool(host='freeasianporn.tv', port=443): Max retries exceeded with url: / (Caused by NewConnectionError('<requests_doh.connector.default.DoHHTTPSConnection object at 0x0000023F7CFCD610>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+URL: betkos.com, Error: HTTPSConnectionPool(host='betkos.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<requests_doh.connector.default.DoHHTTPSConnection object at 0x0000023F7CF23390>, 'Connection to betkos.com timed out. (connect timeout=None)'))
+URL: bandarseksi.com, Error: Failed to query DNS A from host 'bandarseksi.com' (rcode = NXDOMAIN
+URL: melambung.net, Error: Failed to query DNS A from host 'melambung.net' (rcode = NXDOMAIN
+URL: allkoreannc.wordpress.com, Error: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+URL: bacaansex.blogspot.com, Error: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+URL: hadiahpoin7887.com, Error: Failed to query DNS A from host 'hadiahpoin7887.com' (rcode = NXDOMAIN
+URL: streaming-bokep.com, Error: Failed to query DNS A from host 'streaming-bokep.com' (rcode = NXDOMAIN
+URL: klik188.com, Error: HTTPSConnectionPool(host='klik188.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<requests_doh.connector.default.DoHHTTPSConnection object at 0x0000023F7CFC1090>, 'Connection to klik188.com timed out. (connect timeout=None)'))
+URL: iii.xxx, Error: HTTPSConnectionPool(host='iii.xxx', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1006)')))
+URL: sportingbet.com, Error: HTTPSConnectionPool(host='sportingbet.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1006)')))
+URL: geraibokep.blogspot.com, Error: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+URL: dcupdivas.com, Error: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+URL: upornia.com, Error: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+URL: bokep.bz, Error: Failed to query DNS A from host 'bokep.bz' (rcode = NXDOMAIN
+URL: teenwetsex.com, Error: HTTPSConnectionPool(host='teenwetsex.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1006)')))
+URL: caracarawanita.blogspot.com, Status Code: 200
+URL: 18girltube.com, Error: Failed to query DNS A from host '18girltube.com' (rcode = NXDOMAIN
+URL: situsbola.org, Error: Failed to query DNS A from host 'situsbola.org' (rcode = NXDOMAIN
+URL: onlymaturetube.com, Error: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+URL: bolastation.com, Error: HTTPSConnectionPool(host='bolastation.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1006)')))
+URL: obatpelangsing-herbal.com, Error: Failed to query DNS A from host 'obatpelangsing-herbal.com' (rcode = NXDOMAIN
+URL: organcewek.blogspot.com, Status Code: 200
+URL: cewek-hot.mywapblog.com, Error: Failed to query DNS A from host 'cewek-hot.mywapblog.com' (rcode = NXDOMAIN
+URL: armadamarkets.com, Error: HTTPSConnectionPool(host='armadamarkets.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'armadamarkets.com'. (_ssl.c:1006)")))
+URL: desi.gay.pictures2.peperonity.com, Error: Failed to query DNS A from host 'desi.gay.pictures2.peperonity.com' (rcode = NXDOMAIN
+URL: xxxblognews.com, Error: Failed to query DNS A from host 'xxxblognews.com' (rcode = NXDOMAIN
+URL: x.videos.com, Error: HTTPSConnectionPool(host='x.videos.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1006)')))
+URL: modelmulus.org, Error: Failed to query DNS A from host 'modelmulus.org' (rcode = NXDOMAIN
+URL: joinserba.blogspot.com, Status Code: 200
+URL: evaangelinaxxxx.com, Error: HTTPSConnectionPool(host='evaangelinaxxxx.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1006)')))
+URL: classicarchive.org, Error: HTTPSConnectionPool(host='classicarchive.org', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))
+URL: charmingcuties.com, Error: HTTPSConnectionPool(host='charmingcuties.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1006)')))
+URL: mesmatures.com, Error: Failed to query DNS A from host 'mesmatures.com' (rcode = NXDOMAIN
+URL: indo3gp-streaming.blogspot.com, Error: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+URL: galeryhots.blogspot.com, Status Code: 200
+URL: punishmentcentral.com, Error: HTTPSConnectionPool(host='punishmentcentral.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1006)')))
+URL: lintasmalam.info, Error: Failed to query DNS A from host 'lintasmalam.info' (rcode = NXDOMAIN
+URL: www2.pokerclub88.com, Error: Failed to query DNS A from host 'www2.pokerclub88.com' (rcode = NXDOMAIN
+URL: justasiantube.com, Error: Failed to query DNS A from host 'justasiantube.com' (rcode = NXDOMAIN
+URL: girlsdelta.in, Error: Failed to query DNS A from host 'girlsdelta.in' (rcode = NXDOMAIN
+URL: candyboytoy4u.peperonity.com, Error: Failed to query DNS A from host 'candyboytoy4u.peperonity.com' (rcode = NXDOMAIN
+URL: aeluwy.blogspot.com, Status Code: 200
+URL: shite.xtgem.com, Error: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+URL: nightdreambabe.com, Error: HTTPSConnectionPool(host='nightdreambabe.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1006)')))
+URL: mba888.com, Status Code: 200
+URL: mporn.xxx, Error: Failed to query DNS A from host 'mporn.xxx' (rcode = NXDOMAIN
+URL: bokepindo.entot.net, Error: HTTPSConnectionPool(host='bokepindo.entot.net', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1006)')))
+URL: bokepabgstreaming.blogspot.com, Error: HTTPSConnectionPool(host='bokepabgstreaming.blogspot.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1006)')))
+URL: moral-insanity.org, Error: Failed to query DNS A from host 'moral-insanity.org' (rcode = NXDOMAIN
+URL: pornocex.com, Error: Failed to query DNS A from host 'pornocex.com' (rcode = NXDOMAIN
+URL: hotgayclips.blogspot.com, Error: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+URL: casino.carrieshosting.com, Error: HTTPSConnectionPool(host='casino.carrieshosting.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1006)')))
+URL: pictures-xxx.heck.in, Error: HTTPSConnectionPool(host='pictures-xxx.heck.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pictures-xxx.heck.in'. (_ssl.c:1006)")))
